@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-07T13:42:42.144398841Z",
+  "generated_at": "2026-12-21T10:56:03.196476402Z",
   "distribution": "ubuntu",
   "package_name": "linux-image-<VERSION>-generic",
   "releases": [
@@ -691,6 +691,13 @@
         87
       ]
     },
+    "CONFIG_6LOWPAN_DEBUGFS": {},
+    "CONFIG_6LOWPAN_GHC_EXT_HDR_DEST": {},
+    "CONFIG_6LOWPAN_GHC_EXT_HDR_FRAG": {},
+    "CONFIG_6LOWPAN_GHC_EXT_HDR_HOP": {},
+    "CONFIG_6LOWPAN_GHC_EXT_HDR_ROUTE": {},
+    "CONFIG_6LOWPAN_GHC_ICMPV6": {},
+    "CONFIG_6LOWPAN_GHC_UDP": {},
     "CONFIG_6LOWPAN_NHC": {
       "module": [
         0,
@@ -1562,6 +1569,8 @@
         87
       ]
     },
+    "CONFIG_8139TOO_TUNE_TWISTER": {},
+    "CONFIG_8139_OLD_RX_RESET": {},
     "CONFIG_842_COMPRESS": {
       "module": [
         0,
@@ -2184,6 +2193,7 @@
         87
       ]
     },
+    "CONFIG_A11Y_BRAILLE_CONSOLE": {},
     "CONFIG_A64FX_DIAG": {},
     "CONFIG_AAEON_IWMI_WDT": {},
     "CONFIG_AB3100_CORE": {
@@ -2545,6 +2555,7 @@
         87
       ]
     },
+    "CONFIG_ACENIC_OMIT_TIGON_I": {},
     "CONFIG_ACERHDF": {},
     "CONFIG_ACER_WIRELESS": {},
     "CONFIG_ACER_WMI": {},
@@ -2558,6 +2569,7 @@
     "CONFIG_ACPI_APEI": {},
     "CONFIG_ACPI_APEI_EINJ": {},
     "CONFIG_ACPI_APEI_EINJ_CXL": {},
+    "CONFIG_ACPI_APEI_ERST_DEBUG": {},
     "CONFIG_ACPI_APEI_GHES": {},
     "CONFIG_ACPI_APEI_GHES_NVIDIA": {},
     "CONFIG_ACPI_APEI_MEMORY_FAILURE": {},
@@ -7145,6 +7157,7 @@
         87
       ]
     },
+    "CONFIG_ADFS_FS_RW": {},
     "CONFIG_ADIN1100_PHY": {},
     "CONFIG_ADIN1110": {},
     "CONFIG_ADIN1140": {},
@@ -9999,6 +10012,7 @@
         87
       ]
     },
+    "CONFIG_AHCI_SUNXI": {},
     "CONFIG_AHCI_TEGRA": {
       "module": [
         13,
@@ -10273,6 +10287,7 @@
         ]
       ]
     },
+    "CONFIG_AIC79XX_DEBUG_ENABLE": {},
     "CONFIG_AIC79XX_DEBUG_MASK": {
       "other": [
         [
@@ -11108,6 +11123,7 @@
         ]
       ]
     },
+    "CONFIG_AIC7XXX_DEBUG_ENABLE": {},
     "CONFIG_AIC7XXX_DEBUG_MASK": {
       "other": [
         [
@@ -11687,6 +11703,7 @@
         ]
       ]
     },
+    "CONFIG_AIC94XX_DEBUG": {},
     "CONFIG_AIM_CDEV": {},
     "CONFIG_AIM_NETWORK": {},
     "CONFIG_AIM_SOUND": {},
@@ -13942,6 +13959,7 @@
         87
       ]
     },
+    "CONFIG_ANDROID_BINDER_IPC_RUST": {},
     "CONFIG_ANON_INODES": {},
     "CONFIG_ANON_VMA_NAME": {},
     "CONFIG_AOSONG_AGS02MA": {},
@@ -14448,7 +14466,6 @@
         56
       ]
     },
-    "CONFIG_AP_DEBUG": {},
     "CONFIG_AQTION": {
       "module": [
         0,
@@ -14781,6 +14798,7 @@
     },
     "CONFIG_ARCH_AXIADO": {},
     "CONFIG_ARCH_AXXIA": {},
+    "CONFIG_ARCH_BCM": {},
     "CONFIG_ARCH_BCM2835": {},
     "CONFIG_ARCH_BCM4908": {},
     "CONFIG_ARCH_BCM_IPROC": {},
@@ -23181,7 +23199,9 @@
       ]
     },
     "CONFIG_ARM64": {},
+    "CONFIG_ARM64_16K_PAGES": {},
     "CONFIG_ARM64_4K_PAGES": {},
+    "CONFIG_ARM64_64K_PAGES": {},
     "CONFIG_ARM64_ACPI_PARKING_PROTOCOL": {},
     "CONFIG_ARM64_AMU_EXTN": {},
     "CONFIG_ARM64_AS_HAS_MTE": {},
@@ -23193,6 +23213,7 @@
     "CONFIG_ARM64_CONT_PTE_SHIFT": {},
     "CONFIG_ARM64_CONT_SHIFT": {},
     "CONFIG_ARM64_CRYPTO": {},
+    "CONFIG_ARM64_DEBUG_PRIORITY_MASKING": {},
     "CONFIG_ARM64_E0PD": {},
     "CONFIG_ARM64_EPAN": {},
     "CONFIG_ARM64_ERRATUM_1024718": {},
@@ -23240,6 +23261,7 @@
     "CONFIG_ARM64_MODULE_PLTS": {},
     "CONFIG_ARM64_MPAM": {},
     "CONFIG_ARM64_MPAM_DRIVER": {},
+    "CONFIG_ARM64_MPAM_DRIVER_DEBUG": {},
     "CONFIG_ARM64_MPAM_RESCTRL_FS": {},
     "CONFIG_ARM64_MTE": {},
     "CONFIG_ARM64_PAGE_SHIFT": {},
@@ -23254,6 +23276,7 @@
     "CONFIG_ARM64_PTR_AUTH": {},
     "CONFIG_ARM64_PTR_AUTH_KERNEL": {},
     "CONFIG_ARM64_RAS_EXTN": {},
+    "CONFIG_ARM64_RELOC_TEST": {},
     "CONFIG_ARM64_SME": {},
     "CONFIG_ARM64_SSBD": {},
     "CONFIG_ARM64_SVE": {},
@@ -23263,7 +23286,9 @@
     "CONFIG_ARM64_UAO": {},
     "CONFIG_ARM64_USE_LSE_ATOMICS": {},
     "CONFIG_ARM64_VA_BITS": {},
+    "CONFIG_ARM64_VA_BITS_39": {},
     "CONFIG_ARM64_VA_BITS_48": {},
+    "CONFIG_ARM64_VA_BITS_52": {},
     "CONFIG_ARM64_VHE": {},
     "CONFIG_ARM64_WORKAROUND_BROKEN_AMU_CONSTCNT": {},
     "CONFIG_ARM64_WORKAROUND_CLEAN_CACHE": {},
@@ -24770,6 +24795,7 @@
         56
       ]
     },
+    "CONFIG_ARM_NI": {},
     "CONFIG_ARM_OMAP2PLUS_CPUFREQ": {
       "built_in": [
         13,
@@ -24822,6 +24848,7 @@
         56
       ]
     },
+    "CONFIG_ARM_PKVM_GUEST": {},
     "CONFIG_ARM_PL172_MPMC": {
       "module": [
         13,
@@ -24875,6 +24902,7 @@
         56
       ]
     },
+    "CONFIG_ARM_PSCI_CHECKER": {},
     "CONFIG_ARM_PSCI_CPUIDLE": {
       "built_in": [
         13,
@@ -25030,6 +25058,7 @@
         56
       ]
     },
+    "CONFIG_ARM_SCMI_DEBUG_COUNTERS": {},
     "CONFIG_ARM_SCMI_HAVE_MSG": {},
     "CONFIG_ARM_SCMI_HAVE_SHMEM": {},
     "CONFIG_ARM_SCMI_HAVE_TRANSPORT": {},
@@ -25169,10 +25198,13 @@
       ]
     },
     "CONFIG_ARM_SMMU": {},
+    "CONFIG_ARM_SMMU_DISABLE_BYPASS_BY_DEFAULT": {},
+    "CONFIG_ARM_SMMU_LEGACY_DT_BINDINGS": {},
     "CONFIG_ARM_SMMU_MMU_500_CPRE_ERRATA": {},
     "CONFIG_ARM_SMMU_QCOM": {},
     "CONFIG_ARM_SMMU_QCOM_DEBUG": {},
     "CONFIG_ARM_SMMU_V3": {},
+    "CONFIG_ARM_SMMU_V3_IOMMUFD": {},
     "CONFIG_ARM_SMMU_V3_PMU": {},
     "CONFIG_ARM_SMMU_V3_SVA": {},
     "CONFIG_ARM_SP805_WATCHDOG": {
@@ -28135,6 +28167,7 @@
         87
       ]
     },
+    "CONFIG_ATH10K_DEBUG": {},
     "CONFIG_ATH10K_DEBUGFS": {
       "built_in": [
         0,
@@ -28664,6 +28697,8 @@
         81
       ]
     },
+    "CONFIG_ATH11K_CFR": {},
+    "CONFIG_ATH11K_DEBUG": {},
     "CONFIG_ATH11K_DEBUGFS": {
       "built_in": [
         0,
@@ -28934,6 +28969,8 @@
     },
     "CONFIG_ATH12K": {},
     "CONFIG_ATH12K_AHB": {},
+    "CONFIG_ATH12K_COREDUMP": {},
+    "CONFIG_ATH12K_DEBUG": {},
     "CONFIG_ATH12K_DEBUGFS": {},
     "CONFIG_ATH12K_TRACING": {},
     "CONFIG_ATH5K": {
@@ -29003,6 +29040,7 @@
         87
       ]
     },
+    "CONFIG_ATH5K_DEBUG": {},
     "CONFIG_ATH5K_PCI": {
       "built_in": [
         0,
@@ -29070,6 +29108,7 @@
         87
       ]
     },
+    "CONFIG_ATH5K_TRACER": {},
     "CONFIG_ATH6KL": {
       "module": [
         0,
@@ -29137,6 +29176,7 @@
         87
       ]
     },
+    "CONFIG_ATH6KL_DEBUG": {},
     "CONFIG_ATH6KL_SDIO": {
       "module": [
         0,
@@ -29204,6 +29244,7 @@
         87
       ]
     },
+    "CONFIG_ATH6KL_TRACING": {},
     "CONFIG_ATH6KL_USB": {
       "module": [
         0,
@@ -29807,6 +29848,7 @@
         87
       ]
     },
+    "CONFIG_ATH9K_DYNACK": {},
     "CONFIG_ATH9K_HTC": {
       "module": [
         0,
@@ -30520,6 +30562,7 @@
         87
       ]
     },
+    "CONFIG_ATH_DEBUG": {},
     "CONFIG_ATL1": {
       "module": [
         0,
@@ -31124,6 +31167,7 @@
         87
       ]
     },
+    "CONFIG_ATM_BR2684_IPFILTER": {},
     "CONFIG_ATM_CLIP": {
       "module": [
         0,
@@ -31191,6 +31235,7 @@
         87
       ]
     },
+    "CONFIG_ATM_CLIP_NO_ICMP": {},
     "CONFIG_ATM_DRIVERS": {
       "built_in": [
         0,
@@ -31392,6 +31437,8 @@
         87
       ]
     },
+    "CONFIG_ATM_ENI_DEBUG": {},
+    "CONFIG_ATM_ENI_TUNE_BURST": {},
     "CONFIG_ATM_FIRESTREAM": {},
     "CONFIG_ATM_FORE200E": {
       "module": [
@@ -31972,6 +32019,7 @@
         ]
       ]
     },
+    "CONFIG_ATM_FORE200E_USE_TASKLET": {},
     "CONFIG_ATM_HE": {
       "module": [
         0,
@@ -32174,6 +32222,7 @@
         87
       ]
     },
+    "CONFIG_ATM_IA_DEBUG": {},
     "CONFIG_ATM_IDT77252": {
       "module": [
         0,
@@ -32241,6 +32290,8 @@
         87
       ]
     },
+    "CONFIG_ATM_IDT77252_DEBUG": {},
+    "CONFIG_ATM_IDT77252_RCV_ALL": {},
     "CONFIG_ATM_IDT77252_USE_SUNI": {
       "built_in": [
         0,
@@ -32576,6 +32627,8 @@
         87
       ]
     },
+    "CONFIG_ATM_NICSTAR_USE_IDT77105": {},
+    "CONFIG_ATM_NICSTAR_USE_SUNI": {},
     "CONFIG_ATM_SOLOS": {
       "module": [
         0,
@@ -34392,6 +34445,7 @@
         87
       ]
     },
+    "CONFIG_AX88796B_RUST_PHY": {},
     "CONFIG_AXIADO_MAILBOX": {},
     "CONFIG_AXI_DMAC": {
       "module": [
@@ -34797,6 +34851,7 @@
         87
       ]
     },
+    "CONFIG_B43LEGACY_DEBUG": {},
     "CONFIG_B43LEGACY_DMA": {
       "built_in": [
         0,
@@ -34931,6 +34986,7 @@
         87
       ]
     },
+    "CONFIG_B43LEGACY_DMA_MODE": {},
     "CONFIG_B43LEGACY_HWRNG": {
       "built_in": [
         0,
@@ -35266,6 +35322,7 @@
         87
       ]
     },
+    "CONFIG_B43LEGACY_PIO_MODE": {},
     "CONFIG_B43_BCMA": {
       "built_in": [
         0,
@@ -35400,6 +35457,7 @@
         87
       ]
     },
+    "CONFIG_B43_BUSES_BCMA": {},
     "CONFIG_B43_BUSES_BCMA_AND_SSB": {
       "built_in": [
         0,
@@ -35467,6 +35525,8 @@
         87
       ]
     },
+    "CONFIG_B43_BUSES_SSB": {},
+    "CONFIG_B43_DEBUG": {},
     "CONFIG_B43_HWRNG": {
       "built_in": [
         0,
@@ -36070,6 +36130,7 @@
         87
       ]
     },
+    "CONFIG_B43_SDIO": {},
     "CONFIG_B43_SSB": {
       "built_in": [
         0,
@@ -39406,6 +39467,7 @@
         87
       ]
     },
+    "CONFIG_BATMAN_ADV_BATMAN_V": {},
     "CONFIG_BATMAN_ADV_BLA": {
       "built_in": [
         0,
@@ -39540,6 +39602,7 @@
         87
       ]
     },
+    "CONFIG_BATMAN_ADV_DEBUG": {},
     "CONFIG_BATMAN_ADV_MCAST": {
       "built_in": [
         0,
@@ -39674,6 +39737,7 @@
         87
       ]
     },
+    "CONFIG_BATMAN_ADV_TRACING": {},
     "CONFIG_BATTERY_88PM860X": {
       "module": [
         0,
@@ -39947,6 +40011,7 @@
         87
       ]
     },
+    "CONFIG_BATTERY_BQ27XXX_DT_UPDATES_NVM": {},
     "CONFIG_BATTERY_BQ27XXX_HDQ": {
       "module": [
         0,
@@ -42247,6 +42312,7 @@
         87
       ]
     },
+    "CONFIG_BCMA_DEBUG": {},
     "CONFIG_BCMA_DRIVER_GMAC_CMN": {
       "built_in": [
         0,
@@ -43667,6 +43733,7 @@
       ]
     },
     "CONFIG_BE2NET_VXLAN": {},
+    "CONFIG_BEFS_DEBUG": {},
     "CONFIG_BEFS_FS": {
       "module": [
         0,
@@ -44731,6 +44798,7 @@
         87
       ]
     },
+    "CONFIG_BLKDEV_UBLK_LEGACY_OPCODES": {},
     "CONFIG_BLK_CGROUP": {
       "built_in": [
         0,
@@ -48571,6 +48639,7 @@
         87
       ]
     },
+    "CONFIG_BLK_DEV_RUST_NULL": {},
     "CONFIG_BLK_DEV_SD": {
       "built_in": [
         0,
@@ -52543,6 +52612,7 @@
         87
       ]
     },
+    "CONFIG_BOOTPARAM_HARDLOCKUP_PANIC": {},
     "CONFIG_BOOTPARAM_HARDLOCKUP_PANIC_VALUE": {
       "other": [
         [
@@ -54753,6 +54823,7 @@
         87
       ]
     },
+    "CONFIG_BRCMDBG": {},
     "CONFIG_BRCMFMAC": {
       "module": [
         0,
@@ -61834,6 +61905,7 @@
         87
       ]
     },
+    "CONFIG_BT_SELFTEST": {},
     "CONFIG_BT_VIRTIO": {
       "module": [
         49,
@@ -62870,6 +62942,7 @@
         87
       ]
     },
+    "CONFIG_CAIF_DEBUG": {},
     "CONFIG_CAIF_DRIVERS": {
       "built_in": [
         0,
@@ -63948,6 +64021,7 @@
         87
       ]
     },
+    "CONFIG_CAN_DEBUG_DEVICES": {},
     "CONFIG_CAN_DEV": {
       "module": [
         0,
@@ -65324,6 +65398,7 @@
         87
       ]
     },
+    "CONFIG_CAN_MCP251XFD_SANITY": {},
     "CONFIG_CAN_MSCAN": {
       "module": [
         14,
@@ -66060,6 +66135,7 @@
         56
       ]
     },
+    "CONFIG_CAN_ROCKCHIP_CANFD": {},
     "CONFIG_CAN_RX_OFFLOAD": {},
     "CONFIG_CAN_SJA1000": {
       "module": [
@@ -66757,6 +66833,7 @@
         87
       ]
     },
+    "CONFIG_CARL9170_DEBUGFS": {},
     "CONFIG_CARL9170_HWRNG": {
       "built_in": [
         0,
@@ -66958,6 +67035,7 @@
         87
       ]
     },
+    "CONFIG_CARMINE_DRAM_CUSTOM": {},
     "CONFIG_CASSINI": {
       "module": [
         0,
@@ -67153,6 +67231,7 @@
         87
       ]
     },
+    "CONFIG_CB710_DEBUG": {},
     "CONFIG_CB710_DEBUG_ASSUMPTIONS": {
       "built_in": [
         0,
@@ -69469,6 +69548,7 @@
     },
     "CONFIG_CEC_NXP_TDA9950": {},
     "CONFIG_CEC_PIN": {},
+    "CONFIG_CEC_PIN_ERROR_INJ": {},
     "CONFIG_CEC_PLATFORM_DRIVERS": {},
     "CONFIG_CEC_SAMSUNG_S5P": {
       "module": [
@@ -70130,6 +70210,7 @@
         87
       ]
     },
+    "CONFIG_CFG80211_CERTIFICATION_ONUS": {},
     "CONFIG_CFG80211_CRDA_SUPPORT": {
       "built_in": [
         0,
@@ -70331,6 +70412,7 @@
         87
       ]
     },
+    "CONFIG_CFG80211_DEVELOPER_WARNINGS": {},
     "CONFIG_CFG80211_REQUIRE_SIGNED_REGDB": {
       "built_in": [
         0,
@@ -74490,6 +74572,8 @@
         87
       ]
     },
+    "CONFIG_CHARLCD_BL_OFF": {},
+    "CONFIG_CHARLCD_BL_ON": {},
     "CONFIG_CHASH": {},
     "CONFIG_CHECKPOINT_RESTORE": {
       "built_in": [
@@ -76738,7 +76822,6 @@
     },
     "CONFIG_CIO2_BRIDGE": {},
     "CONFIG_CIO_DAC": {},
-    "CONFIG_CIO_INJECT": {},
     "CONFIG_CISS_SCSI_TAPE": {},
     "CONFIG_CIX_MBOX": {},
     "CONFIG_CLANG_VERSION": {
@@ -79967,6 +80050,7 @@
       ]
     },
     "CONFIG_CMA_SIZE_PERNUMA": {},
+    "CONFIG_CMA_SIZE_SEL_MAX": {},
     "CONFIG_CMA_SIZE_SEL_MBYTES": {
       "built_in": [
         0,
@@ -80009,6 +80093,8 @@
         87
       ]
     },
+    "CONFIG_CMA_SIZE_SEL_MIN": {},
+    "CONFIG_CMA_SIZE_SEL_PERCENTAGE": {},
     "CONFIG_CMA_SYSFS": {
       "built_in": [
         49,
@@ -80308,6 +80394,7 @@
         ]
       ]
     },
+    "CONFIG_CMDLINE_FORCE": {},
     "CONFIG_CMDLINE_FROM_BOOTLOADER": {},
     "CONFIG_CMDLINE_LOG_WRAP_IDEAL_LEN": {},
     "CONFIG_CMDLINE_PARTITION": {
@@ -84556,6 +84643,7 @@
         87
       ]
     },
+    "CONFIG_COMEDI_DEBUG": {},
     "CONFIG_COMEDI_DEFAULT_BUF_MAXSIZE_KB": {
       "other": [
         [
@@ -92083,6 +92171,7 @@
         87
       ]
     },
+    "CONFIG_COMPAT_ALIGNMENT_FIXUPS": {},
     "CONFIG_COMPAT_BINFMT_ELF": {
       "built_in": [
         14,
@@ -92223,6 +92312,7 @@
       ]
     },
     "CONFIG_COMPILE_TEST": {},
+    "CONFIG_COMPRESSED_INSTALL": {},
     "CONFIG_CONFIGFS_FS": {
       "built_in": [
         0,
@@ -93374,6 +93464,7 @@
     "CONFIG_CONTEXT_TRACKING": {},
     "CONFIG_CONTEXT_TRACKING_IDLE": {},
     "CONFIG_CONTEXT_TRACKING_USER": {},
+    "CONFIG_CONTEXT_TRACKING_USER_FORCE": {},
     "CONFIG_CONTIG_ALLOC": {
       "built_in": [
         0,
@@ -93650,6 +93741,7 @@
         87
       ]
     },
+    "CONFIG_CORESIGHT": {},
     "CONFIG_CORE_DUMP_DEFAULT_ELF_HEADERS": {
       "built_in": [
         0,
@@ -93944,6 +94036,7 @@
         87
       ]
     },
+    "CONFIG_CPM_TSA": {},
     "CONFIG_CPU5_WDT": {},
     "CONFIG_CPUFREQ_ARCH_CUR_FREQ": {},
     "CONFIG_CPUFREQ_DT": {
@@ -94333,6 +94426,7 @@
         81
       ]
     },
+    "CONFIG_CPU_FREQ_DEFAULT_GOV_CONSERVATIVE": {},
     "CONFIG_CPU_FREQ_DEFAULT_GOV_ONDEMAND": {
       "built_in": [
         13,
@@ -94376,7 +94470,9 @@
       ]
     },
     "CONFIG_CPU_FREQ_DEFAULT_GOV_PERFORMANCE": {},
+    "CONFIG_CPU_FREQ_DEFAULT_GOV_POWERSAVE": {},
     "CONFIG_CPU_FREQ_DEFAULT_GOV_SCHEDUTIL": {},
+    "CONFIG_CPU_FREQ_DEFAULT_GOV_USERSPACE": {},
     "CONFIG_CPU_FREQ_GOV_ATTR_SET": {
       "built_in": [
         13,
@@ -101339,6 +101435,7 @@
     "CONFIG_CRYPTO_DEV_CCP": {},
     "CONFIG_CRYPTO_DEV_CCP_CRYPTO": {},
     "CONFIG_CRYPTO_DEV_CCP_DD": {},
+    "CONFIG_CRYPTO_DEV_CCP_DEBUGFS": {},
     "CONFIG_CRYPTO_DEV_CCREE": {
       "module": [
         0,
@@ -101595,6 +101692,7 @@
       ]
     },
     "CONFIG_CRYPTO_DEV_FSL_CAAM_CRYPTO_API_QI": {},
+    "CONFIG_CRYPTO_DEV_FSL_CAAM_DEBUG": {},
     "CONFIG_CRYPTO_DEV_FSL_CAAM_IMX": {},
     "CONFIG_CRYPTO_DEV_FSL_CAAM_INTC": {
       "built_in": [
@@ -101834,6 +101932,7 @@
         56
       ]
     },
+    "CONFIG_CRYPTO_DEV_FSL_CAAM_RNG_TEST": {},
     "CONFIG_CRYPTO_DEV_FSL_DPAA2_CAAM": {},
     "CONFIG_CRYPTO_DEV_HIFN_795X": {
       "module": [
@@ -102243,6 +102342,7 @@
     "CONFIG_CRYPTO_DEV_QAT_C62XVF": {},
     "CONFIG_CRYPTO_DEV_QAT_DH895xCC": {},
     "CONFIG_CRYPTO_DEV_QAT_DH895xCCVF": {},
+    "CONFIG_CRYPTO_DEV_QAT_ERROR_INJECTION": {},
     "CONFIG_CRYPTO_DEV_QCE": {
       "module": [
         13,
@@ -102261,6 +102361,7 @@
       ]
     },
     "CONFIG_CRYPTO_DEV_QCE_AEAD": {},
+    "CONFIG_CRYPTO_DEV_QCE_ENABLE_AEAD": {},
     "CONFIG_CRYPTO_DEV_QCE_ENABLE_ALL": {
       "built_in": [
         13,
@@ -102278,6 +102379,8 @@
         56
       ]
     },
+    "CONFIG_CRYPTO_DEV_QCE_ENABLE_SHA": {},
+    "CONFIG_CRYPTO_DEV_QCE_ENABLE_SKCIPHER": {},
     "CONFIG_CRYPTO_DEV_QCE_SHA": {
       "built_in": [
         13,
@@ -102486,12 +102589,15 @@
     "CONFIG_CRYPTO_DEV_STM32_CRYP": {},
     "CONFIG_CRYPTO_DEV_STM32_HASH": {},
     "CONFIG_CRYPTO_DEV_SUN4I_SS": {},
+    "CONFIG_CRYPTO_DEV_SUN4I_SS_DEBUG": {},
     "CONFIG_CRYPTO_DEV_SUN4I_SS_PRNG": {},
     "CONFIG_CRYPTO_DEV_SUN8I_CE": {},
+    "CONFIG_CRYPTO_DEV_SUN8I_CE_DEBUG": {},
     "CONFIG_CRYPTO_DEV_SUN8I_CE_HASH": {},
     "CONFIG_CRYPTO_DEV_SUN8I_CE_PRNG": {},
     "CONFIG_CRYPTO_DEV_SUN8I_CE_TRNG": {},
     "CONFIG_CRYPTO_DEV_SUN8I_SS": {},
+    "CONFIG_CRYPTO_DEV_SUN8I_SS_DEBUG": {},
     "CONFIG_CRYPTO_DEV_SUN8I_SS_HASH": {},
     "CONFIG_CRYPTO_DEV_SUN8I_SS_PRNG": {},
     "CONFIG_CRYPTO_DEV_TEGRA": {},
@@ -112630,6 +112736,7 @@
         87
       ]
     },
+    "CONFIG_CXL_EDAC_MEM_FEATURES": {},
     "CONFIG_CXL_EEH": {},
     "CONFIG_CXL_FEATURES": {},
     "CONFIG_CXL_KERNEL_API": {},
@@ -112695,6 +112802,7 @@
     "CONFIG_CXL_PORT": {},
     "CONFIG_CXL_RAS": {},
     "CONFIG_CXL_REGION": {},
+    "CONFIG_CXL_REGION_INVALIDATION_TEST": {},
     "CONFIG_CXL_SUSPEND": {},
     "CONFIG_CX_ECAT": {},
     "CONFIG_CYCLADES": {
@@ -114568,7 +114676,7 @@
     "CONFIG_DEBUG_CLOSURES": {},
     "CONFIG_DEBUG_DEVRES": {},
     "CONFIG_DEBUG_DRIVER": {},
-    "CONFIG_DEBUG_ENTRY": {},
+    "CONFIG_DEBUG_EFI": {},
     "CONFIG_DEBUG_FORCE_FUNCTION_ALIGN_64B": {},
     "CONFIG_DEBUG_FORCE_WEAK_PER_CPU": {},
     "CONFIG_DEBUG_FS": {
@@ -115182,6 +115290,7 @@
         87
       ]
     },
+    "CONFIG_DEBUG_KERNEL_DC": {},
     "CONFIG_DEBUG_KMEMLEAK": {},
     "CONFIG_DEBUG_KOBJECT": {},
     "CONFIG_DEBUG_LIST": {},
@@ -115346,10 +115455,12 @@
     "CONFIG_DEBUG_PAGE_REF": {},
     "CONFIG_DEBUG_PERF_USE_VMALLOC": {},
     "CONFIG_DEBUG_PER_CPU_MAPS": {},
+    "CONFIG_DEBUG_PINCTRL": {},
     "CONFIG_DEBUG_PLIST": {},
     "CONFIG_DEBUG_PREEMPT": {},
     "CONFIG_DEBUG_RODATA": {},
     "CONFIG_DEBUG_RODATA_TEST": {},
+    "CONFIG_DEBUG_RSEQ": {},
     "CONFIG_DEBUG_RT_MUTEXES": {},
     "CONFIG_DEBUG_RWSEMS": {},
     "CONFIG_DEBUG_SECTION_MISMATCH": {},
@@ -120500,6 +120611,7 @@
         87
       ]
     },
+    "CONFIG_DMADEVICES_DEBUG": {},
     "CONFIG_DMAPOOL_TEST": {},
     "CONFIG_DMARD06": {
       "module": [
@@ -120703,6 +120815,7 @@
       ]
     },
     "CONFIG_DMAR_TABLE": {},
+    "CONFIG_DMATEST": {},
     "CONFIG_DMA_ACPI": {},
     "CONFIG_DMA_API_DEBUG": {},
     "CONFIG_DMA_BCM2835": {},
@@ -125230,6 +125343,7 @@
     "CONFIG_DPAA_ERRATUM_A050385": {},
     "CONFIG_DPLL": {},
     "CONFIG_DPLL_REFCNT_TRACKER": {},
+    "CONFIG_DPM_WATCHDOG": {},
     "CONFIG_DPOT_DAC": {
       "module": [
         0,
@@ -128631,6 +128745,7 @@
         56
       ]
     },
+    "CONFIG_DRM_HDLCD_SHOW_UNDERRUN": {},
     "CONFIG_DRM_HISI_HIBMC": {},
     "CONFIG_DRM_HISI_KIRIN": {},
     "CONFIG_DRM_HYPERV": {},
@@ -130459,6 +130574,7 @@
         56
       ]
     },
+    "CONFIG_DRM_MSM_GPU_SUDO": {},
     "CONFIG_DRM_MSM_HDMI": {},
     "CONFIG_DRM_MSM_HDMI_HDCP": {
       "built_in": [
@@ -130754,6 +130870,7 @@
     },
     "CONFIG_DRM_NOUVEAU_CH7006": {},
     "CONFIG_DRM_NOUVEAU_SIL164": {},
+    "CONFIG_DRM_NOUVEAU_SVM": {},
     "CONFIG_DRM_NOVA": {},
     "CONFIG_DRM_NWL_MIPI_DSI": {
       "module": [
@@ -131257,6 +131374,7 @@
     },
     "CONFIG_DRM_PANEL_BOE_TD4320": {},
     "CONFIG_DRM_PANEL_BOE_TH101MB31UIG002_28A": {},
+    "CONFIG_DRM_PANEL_BOE_TV101WUM_LL2": {},
     "CONFIG_DRM_PANEL_BOE_TV101WUM_NL6": {
       "module": [
         0,
@@ -135243,8 +135361,10 @@
     },
     "CONFIG_DRM_PANIC": {},
     "CONFIG_DRM_PANIC_BACKGROUND_COLOR": {},
+    "CONFIG_DRM_PANIC_DEBUG": {},
     "CONFIG_DRM_PANIC_FOREGROUND_COLOR": {},
     "CONFIG_DRM_PANIC_SCREEN": {},
+    "CONFIG_DRM_PANIC_SCREEN_QR_CODE": {},
     "CONFIG_DRM_PANTHOR": {},
     "CONFIG_DRM_PARADE_PS8622": {
       "module": [
@@ -135535,6 +135655,7 @@
         87
       ]
     },
+    "CONFIG_DRM_RADEON_USERPTR": {},
     "CONFIG_DRM_RAS": {},
     "CONFIG_DRM_RCAR_CMM": {
       "module": [
@@ -136120,6 +136241,7 @@
         56
       ]
     },
+    "CONFIG_DRM_TEGRA_DEBUG": {},
     "CONFIG_DRM_TEGRA_FBDEV": {},
     "CONFIG_DRM_TEGRA_STAGING": {
       "built_in": [
@@ -137390,6 +137512,11 @@
     "CONFIG_DRM_XE": {},
     "CONFIG_DRM_XEN": {},
     "CONFIG_DRM_XEN_FRONTEND": {},
+    "CONFIG_DRM_XE_DEBUG": {},
+    "CONFIG_DRM_XE_DEBUG_MEM": {},
+    "CONFIG_DRM_XE_DEBUG_MEMIRQ": {},
+    "CONFIG_DRM_XE_DEBUG_SRIOV": {},
+    "CONFIG_DRM_XE_DEBUG_VM": {},
     "CONFIG_DRM_XE_DISPLAY": {},
     "CONFIG_DRM_XE_DP_TUNNEL": {},
     "CONFIG_DRM_XE_ENABLE_SCHEDTIMEOUT_LIMIT": {},
@@ -137403,6 +137530,8 @@
     "CONFIG_DRM_XE_PREEMPT_TIMEOUT_MIN": {},
     "CONFIG_DRM_XE_TIMESLICE_MAX": {},
     "CONFIG_DRM_XE_TIMESLICE_MIN": {},
+    "CONFIG_DRM_XE_USERPTR_INVAL_INJECT": {},
+    "CONFIG_DRM_XE_WERROR": {},
     "CONFIG_DRM_ZYNQMP_DPSUB": {},
     "CONFIG_DRM_ZYNQMP_DPSUB_AUDIO": {},
     "CONFIG_DS1682": {
@@ -137833,6 +137962,7 @@
         81
       ]
     },
+    "CONFIG_DTPM_DEVFREQ": {},
     "CONFIG_DT_IDLE_GENPD": {},
     "CONFIG_DT_IDLE_STATES": {
       "built_in": [
@@ -139715,6 +139845,7 @@
         87
       ]
     },
+    "CONFIG_DVB_B2C2_FLEXCOP_PCI_DEBUG": {},
     "CONFIG_DVB_B2C2_FLEXCOP_USB": {
       "module": [
         0,
@@ -139782,6 +139913,7 @@
         87
       ]
     },
+    "CONFIG_DVB_B2C2_FLEXCOP_USB_DEBUG": {},
     "CONFIG_DVB_BCM3510": {
       "module": [
         0,
@@ -141122,6 +141254,8 @@
         87
       ]
     },
+    "CONFIG_DVB_DDBRIDGE_MSIENABLE": {},
+    "CONFIG_DVB_DEMUX_SECTION_LOSS_LOG": {},
     "CONFIG_DVB_DIB3000MB": {
       "module": [
         0,
@@ -144058,6 +144192,7 @@
         87
       ]
     },
+    "CONFIG_DVB_MMAP": {},
     "CONFIG_DVB_MN88443X": {
       "module": [
         0,
@@ -147974,6 +148109,7 @@
         87
       ]
     },
+    "CONFIG_DVB_TEST_DRIVERS": {},
     "CONFIG_DVB_TS2020": {
       "module": [
         0,
@@ -148510,6 +148646,7 @@
         87
       ]
     },
+    "CONFIG_DVB_ULE_DEBUG": {},
     "CONFIG_DVB_USB": {
       "module": [
         0,
@@ -149448,6 +149585,7 @@
         87
       ]
     },
+    "CONFIG_DVB_USB_DEBUG": {},
     "CONFIG_DVB_USB_DIB0700": {
       "module": [
         0,
@@ -149649,6 +149787,7 @@
         87
       ]
     },
+    "CONFIG_DVB_USB_DIBUSB_MB_FAULTY": {},
     "CONFIG_DVB_USB_DIBUSB_MC": {
       "module": [
         0,
@@ -153969,6 +154108,7 @@
         81
       ]
     },
+    "CONFIG_EDAC_DEBUG": {},
     "CONFIG_EDAC_DECODE_MCE": {},
     "CONFIG_EDAC_DMC520": {},
     "CONFIG_EDAC_E752X": {},
@@ -154822,6 +154962,7 @@
       ]
     },
     "CONFIG_EFI_ARMSTUB": {},
+    "CONFIG_EFI_ARMSTUB_DTB_LOADER": {},
     "CONFIG_EFI_BOOTLOADER_CONTROL": {
       "module": [
         0,
@@ -154909,6 +155050,8 @@
     "CONFIG_EFI_COCO_SECRET": {},
     "CONFIG_EFI_CUSTOM_SSDT_OVERLAYS": {},
     "CONFIG_EFI_DEV_PATH_PARSER": {},
+    "CONFIG_EFI_DISABLE_PCI_DMA": {},
+    "CONFIG_EFI_DISABLE_RUNTIME": {},
     "CONFIG_EFI_DXE_MEM_ATTRIBUTES": {},
     "CONFIG_EFI_EARLYCON": {
       "built_in": [
@@ -155352,6 +155495,7 @@
         87
       ]
     },
+    "CONFIG_EFI_VARS_PSTORE_DEFAULT_DISABLE": {},
     "CONFIG_EFI_ZBOOT": {},
     "CONFIG_EFS_FS": {
       "module": [
@@ -155797,6 +155941,7 @@
         87
       ]
     },
+    "CONFIG_ENC28J60_WRITEVERIFY": {},
     "CONFIG_ENCLOSURE_SERVICES": {
       "module": [
         0,
@@ -158733,8 +158878,6 @@
       ]
     },
     "CONFIG_EXPOLINE_EXTERN": {},
-    "CONFIG_EXPOLINE_FULL": {},
-    "CONFIG_EXPOLINE_OFF": {},
     "CONFIG_EXPORTFS": {
       "built_in": [
         0,
@@ -161336,6 +161479,8 @@
         87
       ]
     },
+    "CONFIG_F2FS_CHECK_FS": {},
+    "CONFIG_F2FS_FAULT_INJECTION": {},
     "CONFIG_F2FS_FS": {
       "module": [
         0,
@@ -161970,6 +162115,7 @@
         87
       ]
     },
+    "CONFIG_F2FS_IOSTAT": {},
     "CONFIG_F2FS_STAT_FS": {
       "built_in": [
         0,
@@ -163469,6 +163615,8 @@
         87
       ]
     },
+    "CONFIG_FB_3DFX_ACCEL": {},
+    "CONFIG_FB_3DFX_I2C": {},
     "CONFIG_FB_ARC": {},
     "CONFIG_FB_ARK": {
       "module": [
@@ -163956,6 +164104,7 @@
         87
       ]
     },
+    "CONFIG_FB_ATY_GENERIC_LCD": {},
     "CONFIG_FB_ATY_GX": {
       "built_in": [
         0,
@@ -166434,6 +166583,7 @@
         87
       ]
     },
+    "CONFIG_FB_NVIDIA_DEBUG": {},
     "CONFIG_FB_NVIDIA_I2C": {
       "built_in": [
         0,
@@ -167197,6 +167347,7 @@
         87
       ]
     },
+    "CONFIG_FB_RADEON_DEBUG": {},
     "CONFIG_FB_RADEON_I2C": {
       "built_in": [
         0,
@@ -167398,6 +167549,7 @@
         87
       ]
     },
+    "CONFIG_FB_RIVA_DEBUG": {},
     "CONFIG_FB_RIVA_I2C": {
       "built_in": [
         0,
@@ -167734,6 +167886,7 @@
         87
       ]
     },
+    "CONFIG_FB_SAVAGE_ACCEL": {},
     "CONFIG_FB_SAVAGE_I2C": {
       "built_in": [
         0,
@@ -172135,6 +172288,7 @@
       ]
     },
     "CONFIG_FIND_BIT_BENCHMARK": {},
+    "CONFIG_FIND_BIT_BENCHMARK_RUST": {},
     "CONFIG_FIND_NORMAL_PAGE": {},
     "CONFIG_FIPS_SIGNATURE_SELFTEST": {},
     "CONFIG_FIQ": {
@@ -174633,6 +174787,7 @@
         87
       ]
     },
+    "CONFIG_FPGA_M10_BMC_SEC_UPDATE": {},
     "CONFIG_FPGA_MGR_ALTERA_CVP": {
       "module": [
         0,
@@ -176575,6 +176730,7 @@
       ]
     },
     "CONFIG_FSI_MASTER_I2CR": {},
+    "CONFIG_FSI_NEW_DEV_NODE": {},
     "CONFIG_FSI_OCC": {
       "module": [
         0,
@@ -176777,6 +176933,7 @@
       ]
     },
     "CONFIG_FSL_BMAN_TEST": {},
+    "CONFIG_FSL_BMAN_TEST_API": {},
     "CONFIG_FSL_DPAA": {},
     "CONFIG_FSL_DPAA2": {},
     "CONFIG_FSL_DPAA2_ETH": {},
@@ -177282,6 +177439,7 @@
         56
       ]
     },
+    "CONFIG_FSL_QMAN_TEST": {},
     "CONFIG_FSL_RCPM": {
       "built_in": [
         13,
@@ -180853,6 +181011,7 @@
       ]
     },
     "CONFIG_FW_CFG_SYSFS": {},
+    "CONFIG_FW_CFG_SYSFS_CMDLINE": {},
     "CONFIG_FW_CS_DSP": {},
     "CONFIG_FW_DEVLINK_SYNC_STATE_TIMEOUT": {},
     "CONFIG_FW_LOADER": {
@@ -181817,6 +181976,7 @@
         87
       ]
     },
+    "CONFIG_GADGET_UAC1_LEGACY": {},
     "CONFIG_GAMEPORT": {
       "module": [
         0,
@@ -195329,6 +195489,7 @@
     "CONFIG_HARDLOCKUP_DETECTOR_BUDDY": {},
     "CONFIG_HARDLOCKUP_DETECTOR_COUNTS_HRTIMER": {},
     "CONFIG_HARDLOCKUP_DETECTOR_PERF": {},
+    "CONFIG_HARDLOCKUP_DETECTOR_PREFER_BUDDY": {},
     "CONFIG_HAS_DMA": {
       "built_in": [
         0,
@@ -214123,6 +214284,7 @@
         81
       ]
     },
+    "CONFIG_HVC_DCC": {},
     "CONFIG_HVC_DRIVER": {
       "built_in": [
         0,
@@ -214551,6 +214713,7 @@
         87
       ]
     },
+    "CONFIG_HWMON_DEBUG_CHIP": {},
     "CONFIG_HWMON_VID": {
       "module": [
         0,
@@ -215738,11 +215901,13 @@
     "CONFIG_HYPERV_KEYBOARD": {},
     "CONFIG_HYPERV_NET": {},
     "CONFIG_HYPERV_STORAGE": {},
+    "CONFIG_HYPERV_TESTING": {},
     "CONFIG_HYPERV_TIMER": {},
     "CONFIG_HYPERV_TSCPAGE": {},
     "CONFIG_HYPERV_UTILS": {},
     "CONFIG_HYPERV_VMBUS": {},
     "CONFIG_HYPERV_VSOCKETS": {},
+    "CONFIG_HYPERV_VTL_MODE": {},
     "CONFIG_HYSDN": {},
     "CONFIG_HYSDN_CAPI": {},
     "CONFIG_HZ": {
@@ -216939,6 +217104,7 @@
       ]
     },
     "CONFIG_I2C_AT91": {},
+    "CONFIG_I2C_AT91_SLAVE_EXPERIMENTAL": {},
     "CONFIG_I2C_ATR": {},
     "CONFIG_I2C_AXXIA": {},
     "CONFIG_I2C_BCM2048": {},
@@ -217916,6 +218082,7 @@
         87
       ]
     },
+    "CONFIG_I2C_GPIO_FAULT_INJECTOR": {},
     "CONFIG_I2C_GXP": {},
     "CONFIG_I2C_HELPER_AUTO": {
       "built_in": [
@@ -222114,6 +222281,7 @@
       ]
     },
     "CONFIG_IDPF": {},
+    "CONFIG_IDPF_SINGLEQ": {},
     "CONFIG_IE6XX_WDT": {},
     "CONFIG_IEEE802154": {
       "module": [
@@ -224997,6 +225165,8 @@
         87
       ]
     },
+    "CONFIG_IIO_SIMPLE_DUMMY_BUFFER": {},
+    "CONFIG_IIO_SIMPLE_DUMMY_EVENTS": {},
     "CONFIG_IIO_SSP_SENSORHUB": {
       "module": [
         0,
@@ -244518,6 +244688,7 @@
       ]
     },
     "CONFIG_IOMMU_IO_PGTABLE_ARMV7S": {},
+    "CONFIG_IOMMU_IO_PGTABLE_ARMV7S_SELFTEST": {},
     "CONFIG_IOMMU_IO_PGTABLE_DART": {},
     "CONFIG_IOMMU_IO_PGTABLE_LPAE": {
       "built_in": [
@@ -247301,6 +247472,7 @@
     },
     "CONFIG_IPMI_KCS_BMC_CDEV_IPMI": {},
     "CONFIG_IPMI_KCS_BMC_SERIO": {},
+    "CONFIG_IPMI_PANIC_EVENT": {},
     "CONFIG_IPMI_PLAT_DATA": {
       "built_in": [
         0,
@@ -250102,6 +250274,7 @@
         87
       ]
     },
+    "CONFIG_IPW2100_DEBUG": {},
     "CONFIG_IPW2100_MONITOR": {
       "built_in": [
         0,
@@ -250236,6 +250409,7 @@
         87
       ]
     },
+    "CONFIG_IPW2200_DEBUG": {},
     "CONFIG_IPW2200_MONITOR": {
       "built_in": [
         0,
@@ -259763,6 +259937,7 @@
     "CONFIG_IRQ_REMAP": {},
     "CONFIG_IRQ_SIM": {},
     "CONFIG_IRQ_STACKS": {},
+    "CONFIG_IRQ_TIME_ACCOUNTING": {},
     "CONFIG_IRQ_UNIPHIER_AIDET": {
       "built_in": [
         13,
@@ -263213,6 +263388,7 @@
         87
       ]
     },
+    "CONFIG_IWLEGACY_DEBUG": {},
     "CONFIG_IWLEGACY_DEBUGFS": {
       "built_in": [
         0,
@@ -263415,6 +263591,7 @@
         87
       ]
     },
+    "CONFIG_IWLWIFI_DEBUG": {},
     "CONFIG_IWLWIFI_DEBUGFS": {
       "built_in": [
         0,
@@ -264333,6 +264510,9 @@
         87
       ]
     },
+    "CONFIG_JFFS2_CMODE_NONE": {},
+    "CONFIG_JFFS2_CMODE_PRIORITY": {},
+    "CONFIG_JFFS2_CMODE_SIZE": {},
     "CONFIG_JFFS2_COMPRESSION_OPTIONS": {
       "built_in": [
         0,
@@ -264857,6 +265037,7 @@
         87
       ]
     },
+    "CONFIG_JFFS2_FS_WBUF_VERIFY": {},
     "CONFIG_JFFS2_FS_WRITEBUFFER": {
       "built_in": [
         0,
@@ -265125,6 +265306,8 @@
         87
       ]
     },
+    "CONFIG_JFFS2_RUBIN": {},
+    "CONFIG_JFFS2_SUMMARY": {},
     "CONFIG_JFFS2_ZLIB": {
       "built_in": [
         0,
@@ -265192,6 +265375,7 @@
         87
       ]
     },
+    "CONFIG_JFS_DEBUG": {},
     "CONFIG_JFS_FS": {
       "module": [
         0,
@@ -269259,7 +269443,6 @@
         87
       ]
     },
-    "CONFIG_KERNEL_BZIP2": {},
     "CONFIG_KERNEL_GZIP": {
       "built_in": [
         13,
@@ -269303,9 +269486,6 @@
       ]
     },
     "CONFIG_KERNEL_IMAGE_BASE": {},
-    "CONFIG_KERNEL_LZ4": {},
-    "CONFIG_KERNEL_LZMA": {},
-    "CONFIG_KERNEL_LZO": {},
     "CONFIG_KERNEL_MODE_NEON": {
       "built_in": [
         13,
@@ -269772,6 +269952,7 @@
       ]
     },
     "CONFIG_KEXEC_HANDOVER": {},
+    "CONFIG_KEXEC_HANDOVER_DEBUG": {},
     "CONFIG_KEXEC_HANDOVER_DEBUGFS": {},
     "CONFIG_KEXEC_HANDOVER_ENABLE_DEFAULT": {},
     "CONFIG_KEXEC_IMAGE_VERIFY_SIG": {},
@@ -272990,6 +273171,7 @@
         87
       ]
     },
+    "CONFIG_KGDB_TESTS": {},
     "CONFIG_KHADAS_MCU_FAN_THERMAL": {
       "module": [
         13,
@@ -275030,7 +275212,6 @@
     },
     "CONFIG_KVM_MMU_LOCKLESS_AGING": {},
     "CONFIG_KVM_PRIVATE_MEM": {},
-    "CONFIG_KVM_S390_UCONTROL": {},
     "CONFIG_KVM_SMM": {},
     "CONFIG_KVM_SW_PROTECTED_VM": {},
     "CONFIG_KVM_VFIO": {
@@ -277214,6 +277395,7 @@
         87
       ]
     },
+    "CONFIG_LDM_DEBUG": {},
     "CONFIG_LDM_PARTITION": {
       "built_in": [
         0,
@@ -284655,6 +284837,7 @@
       ]
     },
     "CONFIG_LIBERTAS_CS": {},
+    "CONFIG_LIBERTAS_DEBUG": {},
     "CONFIG_LIBERTAS_MESH": {
       "built_in": [
         0,
@@ -284923,6 +285106,7 @@
         87
       ]
     },
+    "CONFIG_LIBERTAS_THINFIRM_DEBUG": {},
     "CONFIG_LIBERTAS_THINFIRM_USB": {
       "module": [
         0,
@@ -285382,6 +285566,7 @@
         87
       ]
     },
+    "CONFIG_LIBIPW_DEBUG": {},
     "CONFIG_LIBNVDIMM": {
       "built_in": [
         0,
@@ -286055,6 +286240,7 @@
     "CONFIG_LIVEPATCH_64": {},
     "CONFIG_LIVEUPDATE": {},
     "CONFIG_LIVEUPDATE_MEMFD": {},
+    "CONFIG_LIVEUPDATE_TEST": {},
     "CONFIG_LKDTM": {},
     "CONFIG_LLC": {
       "module": [
@@ -289130,6 +289316,7 @@
         87
       ]
     },
+    "CONFIG_LP_CONSOLE": {},
     "CONFIG_LRU_CACHE": {
       "module": [
         0,
@@ -291697,6 +291884,7 @@
         87
       ]
     },
+    "CONFIG_MAC80211_DEBUG_MENU": {},
     "CONFIG_MAC80211_HAS_RC": {
       "built_in": [
         0,
@@ -295142,7 +295330,6 @@
       ]
     },
     "CONFIG_MAPPING_DIRTY_HELPERS": {},
-    "CONFIG_MARCH_Z10": {},
     "CONFIG_MARCH_Z13": {
       "built_in": [
         15,
@@ -295188,7 +295375,6 @@
         48
       ]
     },
-    "CONFIG_MARCH_Z14": {},
     "CONFIG_MARCH_Z15": {},
     "CONFIG_MARCH_Z15_TUNE": {
       "built_in": [
@@ -295207,10 +295393,7 @@
         82
       ]
     },
-    "CONFIG_MARCH_Z16": {},
     "CONFIG_MARCH_Z16_TUNE": {},
-    "CONFIG_MARCH_Z17": {},
-    "CONFIG_MARCH_Z196": {},
     "CONFIG_MARCH_ZEC12": {},
     "CONFIG_MARCH_ZEC12_TUNE": {},
     "CONFIG_MARVELL_10G_PHY": {
@@ -299718,6 +299901,7 @@
     },
     "CONFIG_MDIO_PIC64HPSC": {},
     "CONFIG_MDIO_REGMAP": {},
+    "CONFIG_MDIO_SUN4I": {},
     "CONFIG_MDIO_THUNDER": {
       "module": [
         0,
@@ -306079,6 +306263,7 @@
         87
       ]
     },
+    "CONFIG_MEMSTICK_DEBUG": {},
     "CONFIG_MEMSTICK_JMICRON_38X": {
       "module": [
         0,
@@ -306414,6 +306599,7 @@
         87
       ]
     },
+    "CONFIG_MEMSTICK_UNSAFE_RESUME": {},
     "CONFIG_MEMTEST": {
       "built_in": [
         0,
@@ -315623,6 +315809,7 @@
         87
       ]
     },
+    "CONFIG_MHI_BUS_DEBUG": {},
     "CONFIG_MHI_BUS_EP": {},
     "CONFIG_MHI_BUS_PCI_GENERIC": {
       "module": [
@@ -323162,6 +323349,7 @@
         87
       ]
     },
+    "CONFIG_MMC_DEBUG": {},
     "CONFIG_MMC_DW": {
       "module": [
         0,
@@ -325339,6 +325527,7 @@
     },
     "CONFIG_MMC_SUNPLUS": {},
     "CONFIG_MMC_SUNXI": {},
+    "CONFIG_MMC_TEST": {},
     "CONFIG_MMC_TIFM_SD": {
       "module": [
         0,
@@ -335597,6 +335786,7 @@
         87
       ]
     },
+    "CONFIG_MTD_CFI_ADV_OPTIONS": {},
     "CONFIG_MTD_CFI_AMDSTD": {
       "module": [
         0,
@@ -336270,6 +336460,7 @@
         87
       ]
     },
+    "CONFIG_MTD_DATAFLASH_WRITE_VERIFY": {},
     "CONFIG_MTD_DOCG3": {},
     "CONFIG_MTD_ESB2ROM": {},
     "CONFIG_MTD_GEN_PROBE": {
@@ -337379,6 +337570,7 @@
         81
       ]
     },
+    "CONFIG_MTD_NAND_DISKONCHIP_BBTWRITE": {},
     "CONFIG_MTD_NAND_DISKONCHIP_PROBE_ADDRESS": {
       "other": [
         [
@@ -337535,6 +337727,7 @@
         ]
       ]
     },
+    "CONFIG_MTD_NAND_DISKONCHIP_PROBE_ADVANCED": {},
     "CONFIG_MTD_NAND_DOCG4": {},
     "CONFIG_MTD_NAND_ECC": {
       "built_in": [
@@ -337740,6 +337933,7 @@
         87
       ]
     },
+    "CONFIG_MTD_NAND_ECC_SW_HAMMING_SMC": {},
     "CONFIG_MTD_NAND_FSL_ELBC": {},
     "CONFIG_MTD_NAND_FSL_IFC": {},
     "CONFIG_MTD_NAND_GPIO": {
@@ -338205,6 +338399,7 @@
     },
     "CONFIG_MTD_NAND_SH_FLCTL": {},
     "CONFIG_MTD_NAND_STM32_FMC2": {},
+    "CONFIG_MTD_NAND_SUNXI": {},
     "CONFIG_MTD_NAND_TANGO": {},
     "CONFIG_MTD_NAND_TEGRA": {
       "module": [
@@ -338531,6 +338726,7 @@
         56
       ]
     },
+    "CONFIG_MTD_ONENAND_OTP": {},
     "CONFIG_MTD_ONENAND_VERIFY_WRITE": {
       "built_in": [
         0,
@@ -338666,6 +338862,7 @@
       ]
     },
     "CONFIG_MTD_PARSER_TRX": {},
+    "CONFIG_MTD_PARTITIONED_MASTER": {},
     "CONFIG_MTD_PCI": {
       "module": [
         0,
@@ -338868,6 +339065,7 @@
         87
       ]
     },
+    "CONFIG_MTD_PHYSMAP_COMPAT": {},
     "CONFIG_MTD_PHYSMAP_GEMINI": {
       "built_in": [
         13,
@@ -339189,6 +339387,8 @@
         87
       ]
     },
+    "CONFIG_MTD_PMC551_BUGFIX": {},
+    "CONFIG_MTD_PMC551_DEBUG": {},
     "CONFIG_MTD_POWERNV_FLASH": {
       "module": [
         14,
@@ -339736,6 +339936,8 @@
         87
       ]
     },
+    "CONFIG_MTD_REDBOOT_PARTS_READONLY": {},
+    "CONFIG_MTD_REDBOOT_PARTS_UNALLOCATED": {},
     "CONFIG_MTD_ROM": {
       "module": [
         0,
@@ -340067,6 +340269,7 @@
         87
       ]
     },
+    "CONFIG_MTD_SPI_NOR_SWP_DISABLE": {},
     "CONFIG_MTD_SPI_NOR_SWP_DISABLE_ON_VOLATILE": {
       "built_in": [
         0,
@@ -340134,6 +340337,7 @@
         87
       ]
     },
+    "CONFIG_MTD_SPI_NOR_SWP_KEEP": {},
     "CONFIG_MTD_SPI_NOR_USE_4K_SECTORS": {
       "built_in": [
         0,
@@ -340335,6 +340539,7 @@
         87
       ]
     },
+    "CONFIG_MTD_TESTS": {},
     "CONFIG_MTD_UBI": {
       "module": [
         0,
@@ -357325,6 +357530,7 @@
         87
       ]
     },
+    "CONFIG_NET_DSA_LOOP": {},
     "CONFIG_NET_DSA_MICROCHIP_KSZ8795": {
       "module": [
         0,
@@ -370088,6 +370294,7 @@
         87
       ]
     },
+    "CONFIG_NET_VENDOR_MEDIATEK": {},
     "CONFIG_NET_VENDOR_MELLANOX": {
       "built_in": [
         0,
@@ -375200,6 +375407,7 @@
       ]
     },
     "CONFIG_NFC_WILINK": {},
+    "CONFIG_NFIT_SECURITY_DEBUG": {},
     "CONFIG_NFP": {
       "module": [
         0,
@@ -375401,6 +375609,7 @@
         87
       ]
     },
+    "CONFIG_NFP_DEBUG": {},
     "CONFIG_NFP_NET_IPSEC": {},
     "CONFIG_NFSD": {
       "module": [
@@ -388093,6 +388302,7 @@
         87
       ]
     },
+    "CONFIG_NL80211_TESTMODE": {},
     "CONFIG_NLATTR": {
       "built_in": [
         0,
@@ -394462,6 +394672,8 @@
         ]
       ]
     },
+    "CONFIG_NOUVEAU_DEBUG_MMU": {},
+    "CONFIG_NOUVEAU_DEBUG_PUSH": {},
     "CONFIG_NOUVEAU_LEGACY_CTX_SUPPORT": {},
     "CONFIG_NOUVEAU_PLATFORM_DRIVER": {
       "built_in": [
@@ -395701,6 +395913,7 @@
         87
       ]
     },
+    "CONFIG_NTB_MSI_TEST": {},
     "CONFIG_NTB_NETDEV": {
       "module": [
         0,
@@ -396648,6 +396861,7 @@
         81
       ]
     },
+    "CONFIG_NVDIMM_SECURITY_TEST": {},
     "CONFIG_NVEC_PAZ00": {
       "module": [
         13,
@@ -396683,6 +396897,7 @@
       ]
     },
     "CONFIG_NVGRACE_GPU_VFIO_PCI": {},
+    "CONFIG_NVHE_EL2_DEBUG": {},
     "CONFIG_NVIDIA_CARMEL_CNP_ERRATUM": {},
     "CONFIG_NVIDIA_CORESIGHT_PMU_ARCH_SYSTEM_PMU": {},
     "CONFIG_NVIDIA_OLYMPUS_1027_ERRATUM": {},
@@ -400324,6 +400539,7 @@
         87
       ]
     },
+    "CONFIG_OF_RECONFIG_NOTIFIER_ERROR_INJECT": {},
     "CONFIG_OF_RESERVED_MEM": {
       "built_in": [
         0,
@@ -400458,6 +400674,7 @@
         87
       ]
     },
+    "CONFIG_OF_UNITTEST": {},
     "CONFIG_OID_REGISTRY": {
       "built_in": [
         0,
@@ -400817,6 +401034,7 @@
         56
       ]
     },
+    "CONFIG_OMAP_GPMC_DEBUG": {},
     "CONFIG_OMAP_HWMOD": {
       "built_in": [
         13,
@@ -401675,6 +401893,7 @@
         56
       ]
     },
+    "CONFIG_OPTEE_INSECURE_LOAD_IMAGE": {},
     "CONFIG_OPTEE_SHM_NUM_PRIV_PAGES": {
       "other": [
         [
@@ -402702,6 +402921,7 @@
         87
       ]
     },
+    "CONFIG_P54_SPI_DEFAULT_EEPROM": {},
     "CONFIG_P54_USB": {
       "module": [
         0,
@@ -403869,6 +404089,7 @@
     "CONFIG_PAGE_SIZE_64KB": {},
     "CONFIG_PAGE_SIZE_LESS_THAN_256KB": {},
     "CONFIG_PAGE_SIZE_LESS_THAN_64KB": {},
+    "CONFIG_PAGE_TABLE_CHECK": {},
     "CONFIG_PAGE_TABLE_ISOLATION": {},
     "CONFIG_PAHOLE_HAS_LANG_EXCLUDE": {},
     "CONFIG_PAHOLE_HAS_SPLIT_BTF": {
@@ -404096,6 +404317,7 @@
         87
       ]
     },
+    "CONFIG_PANEL_CHANGE_MESSAGE": {},
     "CONFIG_PANEL_PARPORT": {
       "other": [
         [
@@ -407856,6 +408078,7 @@
         87
       ]
     },
+    "CONFIG_PATA_HPT3X3_DMA": {},
     "CONFIG_PATA_IMX": {
       "module": [
         13,
@@ -411925,6 +412148,7 @@
     "CONFIG_PCIE_KEEMBAY_EP": {},
     "CONFIG_PCIE_KEEMBAY_HOST": {},
     "CONFIG_PCIE_KIRIN": {},
+    "CONFIG_PCIE_LAYERSCAPE_GEN4": {},
     "CONFIG_PCIE_MEDIATEK": {
       "built_in": [
         13,
@@ -412018,6 +412242,7 @@
         47
       ]
     },
+    "CONFIG_PCIE_MOBIVEIL_PLAT": {},
     "CONFIG_PCIE_NXP_S32G": {},
     "CONFIG_PCIE_PLDA_HOST": {},
     "CONFIG_PCIE_PME": {
@@ -416917,6 +417142,7 @@
     "CONFIG_PHY_INTEL_LGM_EMMC": {},
     "CONFIG_PHY_J721E_WIZ": {},
     "CONFIG_PHY_LAN966X_SERDES": {},
+    "CONFIG_PHY_MA35_USB": {},
     "CONFIG_PHY_MAPPHONE_MDM6600": {
       "module": [
         0,
@@ -418214,6 +418440,7 @@
     "CONFIG_PHY_SUN4I_USB": {},
     "CONFIG_PHY_SUN50I_USB3": {},
     "CONFIG_PHY_SUN6I_MIPI_DPHY": {},
+    "CONFIG_PHY_SUN9I_USB": {},
     "CONFIG_PHY_SUNPLUS_USB": {},
     "CONFIG_PHY_TEGRA194_P2U": {},
     "CONFIG_PHY_TEGRA_XUSB": {
@@ -418455,6 +418682,7 @@
         87
       ]
     },
+    "CONFIG_PID_IN_CONTEXTIDR": {},
     "CONFIG_PID_NS": {
       "built_in": [
         0,
@@ -423856,6 +424084,7 @@
         81
       ]
     },
+    "CONFIG_PM_AUTOSLEEP": {},
     "CONFIG_PM_CLK": {
       "built_in": [
         13,
@@ -424523,8 +424752,10 @@
         ]
       ]
     },
+    "CONFIG_PM_TEST_SUSPEND": {},
     "CONFIG_PM_TRACE": {},
     "CONFIG_PM_TRACE_RTC": {},
+    "CONFIG_PM_USERSPACE_AUTOSLEEP": {},
     "CONFIG_PM_WAKELOCKS": {
       "built_in": [
         13,
@@ -425044,6 +425275,7 @@
     "CONFIG_PNFS_OBJLAYOUT": {},
     "CONFIG_PNP": {},
     "CONFIG_PNPACPI": {},
+    "CONFIG_PNP_DEBUG_MESSAGES": {},
     "CONFIG_POLARFIRE_SOC_AUTO_UPDATE": {},
     "CONFIG_POLARFIRE_SOC_IRQ_MUX": {},
     "CONFIG_POLARFIRE_SOC_MAILBOX": {
@@ -426449,6 +426681,7 @@
         56
       ]
     },
+    "CONFIG_POWER_RESET_XGENE": {},
     "CONFIG_POWER_SEQUENCING": {},
     "CONFIG_POWER_SEQUENCING_PCIE_M2": {},
     "CONFIG_POWER_SEQUENCING_QCOM_WCN": {},
@@ -426520,6 +426753,7 @@
         87
       ]
     },
+    "CONFIG_POWER_SUPPLY_DEBUG": {},
     "CONFIG_POWER_SUPPLY_HWMON": {
       "built_in": [
         0,
@@ -428657,7 +428891,10 @@
       ]
     },
     "CONFIG_PPPOE_HASH_BITS": {},
+    "CONFIG_PPPOE_HASH_BITS_1": {},
+    "CONFIG_PPPOE_HASH_BITS_2": {},
     "CONFIG_PPPOE_HASH_BITS_4": {},
+    "CONFIG_PPPOE_HASH_BITS_8": {},
     "CONFIG_PPPOL2TP": {
       "module": [
         0,
@@ -429654,6 +429891,7 @@
       ]
     },
     "CONFIG_PREEMPT_RCU": {},
+    "CONFIG_PREEMPT_RT": {},
     "CONFIG_PREEMPT_TRACER": {},
     "CONFIG_PREEMPT_VOLUNTARY": {
       "built_in": [
@@ -433084,6 +433322,8 @@
         87
       ]
     },
+    "CONFIG_PSTORE_FTRACE": {},
+    "CONFIG_PSTORE_PMSG": {},
     "CONFIG_PSTORE_RAM": {
       "built_in": [
         13,
@@ -433255,6 +433495,7 @@
         82
       ]
     },
+    "CONFIG_PTDUMP_STAGE2_DEBUGFS": {},
     "CONFIG_PTE_MARKER_UFFD_WP": {},
     "CONFIG_PTP_1588_CLOCK": {
       "built_in": [
@@ -434112,6 +434353,7 @@
         56
       ]
     },
+    "CONFIG_PWM_DEBUG": {},
     "CONFIG_PWM_DWC": {
       "module": [
         0,
@@ -436975,6 +437217,7 @@
         56
       ]
     },
+    "CONFIG_QCOM_WCNSS_PIL": {},
     "CONFIG_QCOM_WDT": {
       "module": [
         13,
@@ -438610,6 +438853,7 @@
         87
       ]
     },
+    "CONFIG_QNX6FS_DEBUG": {},
     "CONFIG_QNX6FS_FS": {
       "module": [
         0,
@@ -441040,7 +441284,6 @@
         82
       ]
     },
-    "CONFIG_RANDOMIZE_IDENTITY_BASE": {},
     "CONFIG_RANDOMIZE_KSTACK_OFFSET": {},
     "CONFIG_RANDOMIZE_KSTACK_OFFSET_DEFAULT": {
       "built_in": [
@@ -441478,6 +441721,7 @@
         87
       ]
     },
+    "CONFIG_RAPIDIO_DEBUG": {},
     "CONFIG_RAPIDIO_DISC_TIMEOUT": {
       "other": [
         [
@@ -441801,6 +442045,7 @@
         87
       ]
     },
+    "CONFIG_RAPIDIO_ENABLE_RX_TX_PORTS": {},
     "CONFIG_RAPIDIO_ENUM_BASIC": {
       "module": [
         0,
@@ -443148,6 +443393,7 @@
       ]
     },
     "CONFIG_RCU_NOCB_CPU": {},
+    "CONFIG_RCU_NOCB_CPU_DEFAULT_ALL": {},
     "CONFIG_RCU_PERF_TEST": {},
     "CONFIG_RCU_REF_SCALE_TEST": {},
     "CONFIG_RCU_SCALE_TEST": {},
@@ -448191,6 +448437,7 @@
         87
       ]
     },
+    "CONFIG_REGULATOR_DEBUG": {},
     "CONFIG_REGULATOR_FAN53555": {
       "module": [
         0,
@@ -455707,6 +455954,7 @@
         82
       ]
     },
+    "CONFIG_RELR": {},
     "CONFIG_REMOTEPROC": {
       "built_in": [
         13,
@@ -459875,6 +460123,8 @@
         87
       ]
     },
+    "CONFIG_ROMFS_BACKED_BY_BOTH": {},
+    "CONFIG_ROMFS_BACKED_BY_MTD": {},
     "CONFIG_ROMFS_FS": {
       "module": [
         0,
@@ -460864,7 +461114,6 @@
       ]
     },
     "CONFIG_RSEQ_DEBUG_DEFAULT_ENABLE": {},
-    "CONFIG_RSEQ_SLICE_EXTENSION": {},
     "CONFIG_RSEQ_STATS": {},
     "CONFIG_RSI_91X": {
       "module": [
@@ -461000,6 +461249,7 @@
         87
       ]
     },
+    "CONFIG_RSI_DEBUGFS": {},
     "CONFIG_RSI_SDIO": {
       "module": [
         0,
@@ -462357,6 +462607,7 @@
         87
       ]
     },
+    "CONFIG_RT2X00_DEBUG": {},
     "CONFIG_RT2X00_LIB": {
       "module": [
         0,
@@ -462491,6 +462742,7 @@
         87
       ]
     },
+    "CONFIG_RT2X00_LIB_DEBUGFS": {},
     "CONFIG_RT2X00_LIB_FIRMWARE": {
       "built_in": [
         0,
@@ -463115,6 +463367,7 @@
         87
       ]
     },
+    "CONFIG_RTC_DEBUG": {},
     "CONFIG_RTC_DRV_88PM80X": {
       "module": [
         0,
@@ -465200,6 +465453,8 @@
         87
       ]
     },
+    "CONFIG_RTC_DRV_DS1689": {},
+    "CONFIG_RTC_DRV_DS17285": {},
     "CONFIG_RTC_DRV_DS1742": {
       "module": [
         0,
@@ -465267,6 +465522,8 @@
         87
       ]
     },
+    "CONFIG_RTC_DRV_DS17485": {},
+    "CONFIG_RTC_DRV_DS17885": {},
     "CONFIG_RTC_DRV_DS2404": {
       "module": [
         0,
@@ -470024,6 +470281,7 @@
         56
       ]
     },
+    "CONFIG_RTC_DRV_TEST": {},
     "CONFIG_RTC_DRV_TI_K3": {},
     "CONFIG_RTC_DRV_TPS6586X": {
       "module": [
@@ -471090,6 +471348,7 @@
         87
       ]
     },
+    "CONFIG_RTC_INTF_DEV_UIE_EMUL": {},
     "CONFIG_RTC_INTF_PROC": {
       "built_in": [
         0,
@@ -473420,6 +473679,7 @@
         87
       ]
     },
+    "CONFIG_RTLWIFI_DEBUG": {},
     "CONFIG_RTLWIFI_DEBUG_ST": {},
     "CONFIG_RTLWIFI_PCI": {
       "module": [
@@ -475000,6 +475260,9 @@
     "CONFIG_RUSTC_SUPPORTS_RISCV": {},
     "CONFIG_RUSTC_VERSION": {},
     "CONFIG_RUSTC_VERSION_TEXT": {},
+    "CONFIG_RUST_BITMAP_HARDENED": {},
+    "CONFIG_RUST_BUILD_ASSERT_ALLOW": {},
+    "CONFIG_RUST_DEBUG_ASSERTIONS": {},
     "CONFIG_RUST_DRM_GEM_SHMEM_HELPER": {},
     "CONFIG_RUST_DRM_GPUVM": {},
     "CONFIG_RUST_FW_LOADER_ABSTRACTIONS": {},
@@ -475736,6 +475999,7 @@
         87
       ]
     },
+    "CONFIG_SAMPLES_RUST": {},
     "CONFIG_SAMPLE_AUXDISPLAY": {},
     "CONFIG_SAMPLE_CONFIGFS": {},
     "CONFIG_SAMPLE_FPROBE": {},
@@ -475743,10 +476007,14 @@
     "CONFIG_SAMPLE_FTRACE_DIRECT_MULTI": {},
     "CONFIG_SAMPLE_FTRACE_OPS": {},
     "CONFIG_SAMPLE_HUNG_TASK": {},
+    "CONFIG_SAMPLE_HW_BREAKPOINT": {},
+    "CONFIG_SAMPLE_KDB": {},
     "CONFIG_SAMPLE_KFIFO": {},
     "CONFIG_SAMPLE_KOBJECT": {},
     "CONFIG_SAMPLE_KPROBES": {},
     "CONFIG_SAMPLE_LIVEPATCH": {},
+    "CONFIG_SAMPLE_QMI_CLIENT": {},
+    "CONFIG_SAMPLE_RPMSG_CLIENT": {},
     "CONFIG_SAMPLE_TRACE_ARRAY": {
       "module": [
         0,
@@ -481687,6 +481955,7 @@
       ]
     },
     "CONFIG_SCSI_HISI_SAS": {},
+    "CONFIG_SCSI_HISI_SAS_DEBUGFS_DEFAULT_ENABLE": {},
     "CONFIG_SCSI_HISI_SAS_PCI": {},
     "CONFIG_SCSI_HPSA": {
       "module": [
@@ -482475,6 +482744,7 @@
         87
       ]
     },
+    "CONFIG_SCSI_IZIP_SLOW_CTR": {},
     "CONFIG_SCSI_LEAPRAID": {},
     "CONFIG_SCSI_LOGGING": {
       "built_in": [
@@ -482703,6 +482973,7 @@
         81
       ]
     },
+    "CONFIG_SCSI_LPFC_DEBUG_FS": {},
     "CONFIG_SCSI_MOD": {
       "built_in": [
         0,
@@ -483791,6 +484062,8 @@
         87
       ]
     },
+    "CONFIG_SCSI_MVSAS_DEBUG": {},
+    "CONFIG_SCSI_MVSAS_TASKLET": {},
     "CONFIG_SCSI_MVUMI": {
       "module": [
         0,
@@ -485143,6 +485416,7 @@
         87
       ]
     },
+    "CONFIG_SCSI_SNIC_DEBUG_FS": {},
     "CONFIG_SCSI_SPI_ATTRS": {
       "module": [
         0,
@@ -486878,6 +487152,7 @@
         87
       ]
     },
+    "CONFIG_SCSI_UFS_HWMON": {},
     "CONFIG_SCSI_UFS_MEDIATEK": {
       "module": [
         13,
@@ -506283,6 +506558,7 @@
         87
       ]
     },
+    "CONFIG_SENSORS_W83795_FANCTRL": {},
     "CONFIG_SENSORS_W83L785TS": {
       "module": [
         0,
@@ -506963,6 +507239,7 @@
       ]
     },
     "CONFIG_SERIAL_8250_CS": {},
+    "CONFIG_SERIAL_8250_DETECT_IRQ": {},
     "CONFIG_SERIAL_8250_DFL": {},
     "CONFIG_SERIAL_8250_DMA": {
       "built_in": [
@@ -507165,6 +507442,7 @@
         87
       ]
     },
+    "CONFIG_SERIAL_8250_EM": {},
     "CONFIG_SERIAL_8250_EXAR": {
       "module": [
         0,
@@ -509388,6 +509666,7 @@
     "CONFIG_SERIAL_ATMEL": {},
     "CONFIG_SERIAL_ATMEL_CONSOLE": {},
     "CONFIG_SERIAL_ATMEL_PDC": {},
+    "CONFIG_SERIAL_ATMEL_TTYAT": {},
     "CONFIG_SERIAL_BCM63XX": {
       "module": [
         0,
@@ -510125,6 +510404,7 @@
         56
       ]
     },
+    "CONFIG_SERIAL_IMX_EARLYCON": {},
     "CONFIG_SERIAL_IPOCTAL": {
       "module": [
         0,
@@ -513876,6 +514156,7 @@
         87
       ]
     },
+    "CONFIG_SERIO_SUN4I_PS2": {},
     "CONFIG_SERIO_XILINX_XPS_PS2": {
       "module": [
         14,
@@ -516569,6 +516850,7 @@
         87
       ]
     },
+    "CONFIG_SKGE_DEBUG": {},
     "CONFIG_SKGE_GENESIS": {
       "built_in": [
         0,
@@ -516703,6 +516985,7 @@
         87
       ]
     },
+    "CONFIG_SKY2_DEBUG": {},
     "CONFIG_SL28CPLD_WATCHDOG": {},
     "CONFIG_SLABINFO": {},
     "CONFIG_SLAB_BUCKETS": {},
@@ -520754,6 +521037,7 @@
         87
       ]
     },
+    "CONFIG_SND_BT87X_OVERCLOCK": {},
     "CONFIG_SND_CA0106": {
       "module": [
         0,
@@ -521114,6 +521398,8 @@
         87
       ]
     },
+    "CONFIG_SND_CTL_FAST_LOOKUP": {},
+    "CONFIG_SND_CTL_INPUT_VALIDATION": {},
     "CONFIG_SND_CTL_LED": {
       "module": [
         49,
@@ -521347,6 +521633,7 @@
     },
     "CONFIG_SND_DAVINCI_SOC_GENERIC_EVM": {},
     "CONFIG_SND_DAVINCI_SOC_MCASP": {},
+    "CONFIG_SND_DEBUG": {},
     "CONFIG_SND_DESIGNWARE_I2S": {
       "module": [
         0,
@@ -523843,6 +524130,7 @@
       ]
     },
     "CONFIG_SND_HDA_CS_DSP_CONTROLS": {},
+    "CONFIG_SND_HDA_CTL_DEV_ID": {},
     "CONFIG_SND_HDA_DSP_LOADER": {
       "built_in": [
         0,
@@ -525057,6 +525345,7 @@
     "CONFIG_SND_HDA_SCODEC_CS35L41_I2C": {},
     "CONFIG_SND_HDA_SCODEC_CS35L41_SPI": {},
     "CONFIG_SND_HDA_SCODEC_CS35L56": {},
+    "CONFIG_SND_HDA_SCODEC_CS35L56_CAL_DEBUGFS": {},
     "CONFIG_SND_HDA_SCODEC_CS35L56_I2C": {},
     "CONFIG_SND_HDA_SCODEC_CS35L56_SPI": {},
     "CONFIG_SND_HDA_SCODEC_TAS2781": {},
@@ -529217,6 +529506,7 @@
         87
       ]
     },
+    "CONFIG_SND_SEQUENCER_OSS": {},
     "CONFIG_SND_SEQ_DEVICE": {
       "module": [
         0,
@@ -532682,6 +532972,8 @@
     "CONFIG_SND_SOC_CS35L45_SPI": {},
     "CONFIG_SND_SOC_CS35L45_TABLES": {},
     "CONFIG_SND_SOC_CS35L56": {},
+    "CONFIG_SND_SOC_CS35L56_CAL_DEBUGFS": {},
+    "CONFIG_SND_SOC_CS35L56_CAL_SET_CTRL": {},
     "CONFIG_SND_SOC_CS35L56_I2C": {},
     "CONFIG_SND_SOC_CS35L56_SDW": {},
     "CONFIG_SND_SOC_CS35L56_SHARED": {},
@@ -537851,6 +538143,7 @@
         56
       ]
     },
+    "CONFIG_SND_SOC_MT2701": {},
     "CONFIG_SND_SOC_MT6351": {
       "module": [
         0,
@@ -538111,6 +538404,7 @@
     },
     "CONFIG_SND_SOC_MT7986": {},
     "CONFIG_SND_SOC_MT7986_WM8960": {},
+    "CONFIG_SND_SOC_MT8173": {},
     "CONFIG_SND_SOC_MT8173_MAX98090": {},
     "CONFIG_SND_SOC_MT8173_RT5650_RT5676": {},
     "CONFIG_SND_SOC_MT8183": {
@@ -542486,6 +542780,7 @@
     "CONFIG_SND_SOC_SOF_COMETLAKE": {},
     "CONFIG_SND_SOC_SOF_COMPRESS": {},
     "CONFIG_SND_SOC_SOF_DEBUG_PROBES": {},
+    "CONFIG_SND_SOC_SOF_DEVELOPER_SUPPORT": {},
     "CONFIG_SND_SOC_SOF_ELKHARTLAKE": {},
     "CONFIG_SND_SOC_SOF_GEMINILAKE": {},
     "CONFIG_SND_SOC_SOF_HDA": {},
@@ -551182,6 +551477,7 @@
       ]
     },
     "CONFIG_SONY_LAPTOP": {},
+    "CONFIG_SOPHGO_CV1800B_ADC": {},
     "CONFIG_SOPHGO_CV1800B_DMAMUX": {},
     "CONFIG_SOPHGO_CV1800_RTCSYS": {},
     "CONFIG_SOPHGO_SG2042_MSI": {},
@@ -551460,6 +551756,7 @@
         87
       ]
     },
+    "CONFIG_SOUND_OSS_CORE_PRECLAIM": {},
     "CONFIG_SP5100_TCO": {},
     "CONFIG_SP7021_EMAC": {},
     "CONFIG_SPACEMIT_CCU": {},
@@ -552670,6 +552967,7 @@
     "CONFIG_SPI_ATMEL": {},
     "CONFIG_SPI_ATMEL_QUADSPI": {},
     "CONFIG_SPI_AX88796C": {},
+    "CONFIG_SPI_AX88796C_COMPRESSION": {},
     "CONFIG_SPI_AXIADO": {},
     "CONFIG_SPI_AXI_SPI_ENGINE": {
       "module": [
@@ -552962,6 +553260,7 @@
     "CONFIG_SPI_CADENCE_XSPI": {},
     "CONFIG_SPI_CH341": {},
     "CONFIG_SPI_CS42L43": {},
+    "CONFIG_SPI_DEBUG": {},
     "CONFIG_SPI_DESIGNWARE": {
       "module": [
         0,
@@ -555148,6 +555447,7 @@
     "CONFIG_SPI_STM32": {},
     "CONFIG_SPI_STM32_OSPI": {},
     "CONFIG_SPI_STM32_QSPI": {},
+    "CONFIG_SPI_SUN4I": {},
     "CONFIG_SPI_SUN6I": {},
     "CONFIG_SPI_SUNPLUS_SP7021": {},
     "CONFIG_SPI_SYNQUACER": {},
@@ -559040,6 +559340,7 @@
         87
       ]
     },
+    "CONFIG_STAGING_MEDIA_DEPRECATED": {},
     "CONFIG_STAGING_RDMA": {},
     "CONFIG_STANDALONE": {
       "built_in": [
@@ -559747,6 +560048,7 @@
         87
       ]
     },
+    "CONFIG_STMMAC_SELFTESTS": {},
     "CONFIG_STMPE_ADC": {
       "module": [
         0,
@@ -561214,6 +561516,7 @@
     "CONFIG_SUN20I_D1_R_CCU": {},
     "CONFIG_SUN20I_GPADC": {},
     "CONFIG_SUN20I_PPU": {},
+    "CONFIG_SUN4I_EMAC": {},
     "CONFIG_SUN4I_GPADC": {},
     "CONFIG_SUN4I_TIMER": {},
     "CONFIG_SUN50I_A100_CCU": {},
@@ -561305,6 +561608,7 @@
         87
       ]
     },
+    "CONFIG_SUNDANCE_MMIO": {},
     "CONFIG_SUNGEM": {
       "module": [
         0,
@@ -562075,6 +562379,7 @@
     "CONFIG_SURFACE_AGGREGATOR": {},
     "CONFIG_SURFACE_AGGREGATOR_BUS": {},
     "CONFIG_SURFACE_AGGREGATOR_CDEV": {},
+    "CONFIG_SURFACE_AGGREGATOR_ERROR_INJECTION": {},
     "CONFIG_SURFACE_AGGREGATOR_HUB": {},
     "CONFIG_SURFACE_AGGREGATOR_REGISTRY": {},
     "CONFIG_SURFACE_AGGREGATOR_TABLET_SWITCH": {},
@@ -562171,6 +562476,7 @@
         81
       ]
     },
+    "CONFIG_SUSPEND_SKIP_SYNC": {},
     "CONFIG_SVC_I3C_MASTER": {
       "module": [
         49,
@@ -569151,6 +569457,7 @@
         87
       ]
     },
+    "CONFIG_TCM_QLA2XXX_DEBUG": {},
     "CONFIG_TCM_USER2": {
       "module": [
         0,
@@ -571347,6 +571654,7 @@
         56
       ]
     },
+    "CONFIG_TEGRA_SOCTHERM": {},
     "CONFIG_TEGRA_TIMER": {
       "built_in": [
         13,
@@ -571768,11 +572076,13 @@
     },
     "CONFIG_TEST_DYNAMIC_DEBUG": {},
     "CONFIG_TEST_FIRMWARE": {},
+    "CONFIG_TEST_FPU": {},
     "CONFIG_TEST_FREE_PAGES": {},
     "CONFIG_TEST_HEXDUMP": {},
     "CONFIG_TEST_HMM": {},
     "CONFIG_TEST_IDA": {},
     "CONFIG_TEST_KALLSYMS": {},
+    "CONFIG_TEST_KEXEC_HANDOVER": {},
     "CONFIG_TEST_KMOD": {},
     "CONFIG_TEST_KSTRTOX": {},
     "CONFIG_TEST_LKM": {},
@@ -572302,6 +572612,10 @@
       ]
     },
     "CONFIG_THERMAL_CORE_TESTING": {},
+    "CONFIG_THERMAL_DEBUGFS": {},
+    "CONFIG_THERMAL_DEFAULT_GOV_BANG_BANG": {},
+    "CONFIG_THERMAL_DEFAULT_GOV_FAIR_SHARE": {},
+    "CONFIG_THERMAL_DEFAULT_GOV_POWER_ALLOCATOR": {},
     "CONFIG_THERMAL_DEFAULT_GOV_STEP_WISE": {
       "built_in": [
         0,
@@ -572369,6 +572683,7 @@
         87
       ]
     },
+    "CONFIG_THERMAL_DEFAULT_GOV_USER_SPACE": {},
     "CONFIG_THERMAL_EMERGENCY_POWEROFF_DELAY_MS": {
       "other": [
         [
@@ -576950,6 +577265,7 @@
     "CONFIG_TI_K3_AM65_CPTS": {},
     "CONFIG_TI_K3_CPPI_DESC_POOL": {},
     "CONFIG_TI_K3_DSP_REMOTEPROC": {},
+    "CONFIG_TI_K3_M4_REMOTEPROC": {},
     "CONFIG_TI_K3_PSIL": {},
     "CONFIG_TI_K3_R5_REMOTEPROC": {},
     "CONFIG_TI_K3_RINGACC": {},
@@ -577028,6 +577344,7 @@
       ]
     },
     "CONFIG_TI_SCI_CLK": {},
+    "CONFIG_TI_SCI_CLK_PROBE_FROM_FW": {},
     "CONFIG_TI_SCI_INTA_IRQCHIP": {},
     "CONFIG_TI_SCI_INTA_MSI_DOMAIN": {},
     "CONFIG_TI_SCI_INTR_IRQCHIP": {},
@@ -582485,6 +582802,7 @@
         87
       ]
     },
+    "CONFIG_TOUCHSCREEN_SUN4I": {},
     "CONFIG_TOUCHSCREEN_SUR40": {
       "module": [
         0,
@@ -588131,6 +588449,9 @@
         87
       ]
     },
+    "CONFIG_TULIP_MMIO": {},
+    "CONFIG_TULIP_MWI": {},
+    "CONFIG_TULIP_NAPI": {},
     "CONFIG_TUN": {
       "built_in": [
         0,
@@ -588224,7 +588545,6 @@
       ]
     },
     "CONFIG_TUNE_CPU": {},
-    "CONFIG_TUNE_DEFAULT": {},
     "CONFIG_TUNE_GENERIC": {
       "built_in": [
         0,
@@ -588254,7 +588574,6 @@
         87
       ]
     },
-    "CONFIG_TUNE_Z10": {},
     "CONFIG_TUNE_Z13": {
       "built_in": [
         15,
@@ -588271,7 +588590,6 @@
         48
       ]
     },
-    "CONFIG_TUNE_Z14": {},
     "CONFIG_TUNE_Z15": {
       "built_in": [
         58,
@@ -588290,8 +588608,6 @@
       ]
     },
     "CONFIG_TUNE_Z16": {},
-    "CONFIG_TUNE_Z17": {},
-    "CONFIG_TUNE_Z196": {},
     "CONFIG_TUNE_ZEC12": {},
     "CONFIG_TUN_VNET_CROSS_LE": {},
     "CONFIG_TURRIS_MOX_RWTM": {
@@ -589880,6 +590196,7 @@
         87
       ]
     },
+    "CONFIG_UBIFS_FS_ADVANCED_COMPR": {},
     "CONFIG_UBIFS_FS_AUTHENTICATION": {
       "built_in": [
         0,
@@ -590290,6 +590607,7 @@
     "CONFIG_UBSAN_BOUNDS_STRICT": {},
     "CONFIG_UBSAN_DIV_ZERO": {},
     "CONFIG_UBSAN_ENUM": {},
+    "CONFIG_UBSAN_KVM_EL2": {},
     "CONFIG_UBSAN_ONLY_BOUNDS": {},
     "CONFIG_UBSAN_SANITIZE_ALL": {},
     "CONFIG_UBSAN_SHIFT": {},
@@ -591572,6 +591890,7 @@
         ]
       ]
     },
+    "CONFIG_UFS_DEBUG": {},
     "CONFIG_UFS_FS": {
       "module": [
         0,
@@ -591639,6 +591958,7 @@
         87
       ]
     },
+    "CONFIG_UFS_FS_WRITE": {},
     "CONFIG_UHID": {
       "module": [
         0,
@@ -593831,6 +594151,8 @@
       ]
     },
     "CONFIG_USB4_CONFIGFS": {},
+    "CONFIG_USB4_DEBUGFS_WRITE": {},
+    "CONFIG_USB4_DMA_TEST": {},
     "CONFIG_USB4_NET": {
       "module": [
         0,
@@ -593966,6 +594288,7 @@
         87
       ]
     },
+    "CONFIG_USBIP_DEBUG": {},
     "CONFIG_USBIP_HOST": {
       "module": [
         0,
@@ -598997,6 +599320,7 @@
         87
       ]
     },
+    "CONFIG_USB_DUMMY_HCD": {},
     "CONFIG_USB_DWC2": {
       "built_in": [
         0,
@@ -599064,6 +599388,7 @@
         87
       ]
     },
+    "CONFIG_USB_DWC2_DEBUG": {},
     "CONFIG_USB_DWC2_HOST": {
       "built_in": [
         0,
@@ -599200,6 +599525,7 @@
         87
       ]
     },
+    "CONFIG_USB_DWC2_TRACK_MISSED_SOFS": {},
     "CONFIG_USB_DWC3": {
       "module": [
         0,
@@ -599353,6 +599679,7 @@
         56
       ]
     },
+    "CONFIG_USB_DWC3_GADGET": {},
     "CONFIG_USB_DWC3_GENERIC_PLAT": {},
     "CONFIG_USB_DWC3_GOOGLE": {},
     "CONFIG_USB_DWC3_HAPS": {
@@ -599422,6 +599749,7 @@
         87
       ]
     },
+    "CONFIG_USB_DWC3_HOST": {},
     "CONFIG_USB_DWC3_IMX": {},
     "CONFIG_USB_DWC3_IMX8MP": {},
     "CONFIG_USB_DWC3_KEYSTONE": {},
@@ -600808,6 +601136,7 @@
         87
       ]
     },
+    "CONFIG_USB_FEW_INIT_RETRIES": {},
     "CONFIG_USB_FHCI_HCD": {
       "module": [
         14,
@@ -602802,6 +603131,9 @@
         87
       ]
     },
+    "CONFIG_USB_GADGET_DEBUG": {},
+    "CONFIG_USB_GADGET_DEBUG_FILES": {},
+    "CONFIG_USB_GADGET_DEBUG_FS": {},
     "CONFIG_USB_GADGET_STORAGE_NUM_BUFFERS": {
       "other": [
         [
@@ -606999,6 +607331,7 @@
         87
       ]
     },
+    "CONFIG_USB_G_DBGP_PRINTK": {},
     "CONFIG_USB_G_DBGP_SERIAL": {
       "built_in": [
         0,
@@ -607694,6 +608027,7 @@
         87
       ]
     },
+    "CONFIG_USB_HCD_TEST_MODE": {},
     "CONFIG_USB_HID": {
       "module": [
         0,
@@ -608636,6 +608970,7 @@
         87
       ]
     },
+    "CONFIG_USB_ISP1760_GADGET_ROLE": {},
     "CONFIG_USB_ISP1760_HCD": {
       "built_in": [
         0,
@@ -608703,6 +609038,7 @@
         87
       ]
     },
+    "CONFIG_USB_ISP1760_HOST_ROLE": {},
     "CONFIG_USB_ISP1761_UDC": {
       "built_in": [
         0,
@@ -609644,6 +609980,7 @@
         87
       ]
     },
+    "CONFIG_USB_M66592": {},
     "CONFIG_USB_MA901": {
       "module": [
         0,
@@ -610399,6 +610736,7 @@
         56
       ]
     },
+    "CONFIG_USB_MTU3_DEBUG": {},
     "CONFIG_USB_MTU3_DUAL_ROLE": {
       "built_in": [
         13,
@@ -610416,6 +610754,8 @@
         56
       ]
     },
+    "CONFIG_USB_MTU3_GADGET": {},
+    "CONFIG_USB_MTU3_HOST": {},
     "CONFIG_USB_MUSB_AM335X_CHILD": {},
     "CONFIG_USB_MUSB_AM35X": {
       "module": [
@@ -610518,6 +610858,7 @@
         87
       ]
     },
+    "CONFIG_USB_MUSB_GADGET": {},
     "CONFIG_USB_MUSB_HDRC": {
       "built_in": [
         13,
@@ -610587,6 +610928,7 @@
         87
       ]
     },
+    "CONFIG_USB_MUSB_HOST": {},
     "CONFIG_USB_MUSB_MEDIATEK": {
       "module": [
         13,
@@ -613196,9 +613538,12 @@
       ]
     },
     "CONFIG_USB_ONBOARD_DEV": {},
+    "CONFIG_USB_ONBOARD_DEV_USB5744": {},
     "CONFIG_USB_ONBOARD_HUB": {},
     "CONFIG_USB_OTG": {},
+    "CONFIG_USB_OTG_DISABLE_EXTERNAL_HUB": {},
     "CONFIG_USB_OTG_FSM": {},
+    "CONFIG_USB_OTG_PRODUCTLIST": {},
     "CONFIG_USB_OXU210HP_HCD": {
       "module": [
         0,
@@ -613669,6 +614014,7 @@
         87
       ]
     },
+    "CONFIG_USB_PWC_DEBUG": {},
     "CONFIG_USB_PWC_INPUT_EVDEV": {
       "built_in": [
         0,
@@ -617374,6 +617720,7 @@
         87
       ]
     },
+    "CONFIG_USB_SERIAL_SAFE_PADDED": {},
     "CONFIG_USB_SERIAL_SIERRAWIRELESS": {
       "module": [
         0,
@@ -619215,6 +619562,7 @@
         87
       ]
     },
+    "CONFIG_USB_STORAGE_DEBUG": {},
     "CONFIG_USB_STORAGE_ENE_UB6250": {
       "module": [
         0,
@@ -625698,6 +626046,7 @@
         56
       ]
     },
+    "CONFIG_VF_USE_PIT_TIMER": {},
     "CONFIG_VGASTATE": {
       "module": [
         0,
@@ -628715,6 +629064,7 @@
         87
       ]
     },
+    "CONFIG_VIDEO_ADV_DEBUG": {},
     "CONFIG_VIDEO_AK7375": {
       "module": [
         0,
@@ -632180,6 +632530,7 @@
       ]
     },
     "CONFIG_VIDEO_FB_IVTV_FORCE_PAT": {},
+    "CONFIG_VIDEO_FIXED_MINOR_RANGES": {},
     "CONFIG_VIDEO_GC0308": {},
     "CONFIG_VIDEO_GC0310": {},
     "CONFIG_VIDEO_GC05A2": {},
@@ -636860,6 +637211,7 @@
         87
       ]
     },
+    "CONFIG_VIDEO_PVRUSB2_DEBUGIFC": {},
     "CONFIG_VIDEO_PVRUSB2_DVB": {
       "built_in": [
         0,
@@ -645188,6 +645540,7 @@
     },
     "CONFIG_VIRT_XFER_TO_GUEST_WORK": {},
     "CONFIG_VISCONTI_WATCHDOG": {},
+    "CONFIG_VISL_DEBUGFS": {},
     "CONFIG_VITESSE_PHY": {
       "module": [
         0,
@@ -648811,6 +649164,7 @@
         87
       ]
     },
+    "CONFIG_W1_SLAVE_DS2433_CRC": {},
     "CONFIG_W1_SLAVE_DS2438": {
       "module": [
         0,
@@ -650997,6 +651351,7 @@
         87
       ]
     },
+    "CONFIG_WCN36XX_DEBUGFS": {},
     "CONFIG_WDAT_WDT": {},
     "CONFIG_WDTPCI": {
       "module": [
@@ -652734,6 +653089,8 @@
         87
       ]
     },
+    "CONFIG_WIZNET_BUS_DIRECT": {},
+    "CONFIG_WIZNET_BUS_INDIRECT": {},
     "CONFIG_WIZNET_W5100": {
       "module": [
         0,
@@ -655658,6 +656015,7 @@
     "CONFIG_XEN_PRIVCMD": {},
     "CONFIG_XEN_PRIVCMD_EVENTFD": {},
     "CONFIG_XEN_PV": {},
+    "CONFIG_XEN_PVCALLS_BACKEND": {},
     "CONFIG_XEN_PVCALLS_FRONTEND": {},
     "CONFIG_XEN_PVH": {},
     "CONFIG_XEN_PVHVM": {},
@@ -655677,6 +656035,7 @@
     "CONFIG_XEN_TMEM": {},
     "CONFIG_XEN_UNPOPULATED_ALLOC": {},
     "CONFIG_XEN_VIRTIO": {},
+    "CONFIG_XEN_VIRTIO_FORCE_GRANT": {},
     "CONFIG_XEN_WDT": {},
     "CONFIG_XEN_XENBUS_FRONTEND": {},
     "CONFIG_XE_VFIO_PCI": {},
@@ -659626,6 +659985,7 @@
         87
       ]
     },
+    "CONFIG_ZD1211RW_DEBUG": {},
     "CONFIG_ZEROPLUS_FF": {
       "built_in": [
         0,
@@ -662696,6 +663056,7 @@
       ]
     },
     "CONFIG_ZYNQMP_FIRMWARE": {},
+    "CONFIG_ZYNQMP_FIRMWARE_DEBUG": {},
     "CONFIG_ZYNQMP_IPI_MBOX": {},
     "CONFIG_ZYNQMP_PM_DOMAINS": {},
     "CONFIG_ZYNQMP_POWER": {}
