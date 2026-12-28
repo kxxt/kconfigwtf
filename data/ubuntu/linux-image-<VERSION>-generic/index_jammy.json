@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "generated_at": "2026-12-07T13:42:42.144398841Z",
+  "generated_at": "2026-12-28T11:51:57.518403729Z",
   "distribution": "ubuntu",
   "package_name": "linux-image-<VERSION>-generic",
   "releases": [
@@ -36672,6 +36672,7 @@
       ]
     },
     "CONFIG_BLK_DEV_ZONED_LOOP": {},
+    "CONFIG_BLK_ERROR_INJECTION": {},
     "CONFIG_BLK_ICQ": {
       "built_in": [
         60,
@@ -46531,7 +46532,6 @@
         64
       ]
     },
-    "CONFIG_CACHEFILES_ONDEMAND": {},
     "CONFIG_CACHEMAINT_FOR_DMA": {},
     "CONFIG_CACHEMAINT_FOR_HOTPLUG": {},
     "CONFIG_CACHESTAT_SYSCALL": {},
@@ -85491,7 +85491,6 @@
     "CONFIG_DEBUG_DRIVER": {},
     "CONFIG_DEBUG_ENTRY": {},
     "CONFIG_DEBUG_FORCE_FUNCTION_ALIGN_64B": {},
-    "CONFIG_DEBUG_FORCE_WEAK_PER_CPU": {},
     "CONFIG_DEBUG_FS": {
       "built_in": [
         0,
@@ -89912,7 +89911,6 @@
     },
     "CONFIG_DMABUF_HEAPS_SYSTEM_CC_SHARED": {},
     "CONFIG_DMABUF_MOVE_NOTIFY": {},
-    "CONFIG_DMABUF_SELFTESTS": {},
     "CONFIG_DMADEVICES": {
       "built_in": [
         0,
@@ -90244,7 +90242,6 @@
         12
       ]
     },
-    "CONFIG_DMA_FENCE_TRACE": {},
     "CONFIG_DMA_MAP_BENCHMARK": {},
     "CONFIG_DMA_NEED_SYNC": {},
     "CONFIG_DMA_NONCOHERENT_MMAP": {
@@ -94153,6 +94150,7 @@
         64
       ]
     },
+    "CONFIG_DRM_AMD_DC_DCE": {},
     "CONFIG_DRM_AMD_DC_DCN": {
       "built_in": [
         0,
@@ -169169,6 +169167,7 @@
       ]
     },
     "CONFIG_IMA_DISABLE_HTABLE": {},
+    "CONFIG_IMA_INIT_LATE_SYNC": {},
     "CONFIG_IMA_KEXEC": {
       "built_in": [
         1,
@@ -291863,6 +291862,7 @@
         64
       ]
     },
+    "CONFIG_NTFS_DEBUG": {},
     "CONFIG_NTFS_FS": {
       "module": [
         0,
@@ -293170,6 +293170,7 @@
       ]
     },
     "CONFIG_NVME_TARGET_AUTH": {},
+    "CONFIG_NVME_TARGET_AUTH_DEBUG": {},
     "CONFIG_NVME_TARGET_DEBUGFS": {},
     "CONFIG_NVME_TARGET_FC": {
       "module": [
@@ -297437,6 +297438,7 @@
         64
       ]
     },
+    "CONFIG_PAGE_TABLE_CHECK": {},
     "CONFIG_PAGE_TABLE_ISOLATION": {
       "built_in": [
         0,
@@ -302755,10 +302757,6 @@
         64
       ]
     },
-    "CONFIG_PCIE_BUS_PEER2PEER": {},
-    "CONFIG_PCIE_BUS_PERFORMANCE": {},
-    "CONFIG_PCIE_BUS_SAFE": {},
-    "CONFIG_PCIE_BUS_TUNE_OFF": {},
     "CONFIG_PCIE_CADENCE": {
       "built_in": [
         1,
@@ -318280,6 +318278,7 @@
       ]
     },
     "CONFIG_PROBE_EVENTS_BTF_ARGS": {},
+    "CONFIG_PROBE_EVENTS_DUMP_FETCHARG": {},
     "CONFIG_PROCESSOR_SELECT": {
       "built_in": [
         0,
@@ -326114,7 +326113,6 @@
       ]
     },
     "CONFIG_RAMDAX": {},
-    "CONFIG_RANDOM32_SELFTEST": {},
     "CONFIG_RANDOMIZE_BASE": {
       "built_in": [
         0,
@@ -328871,7 +328869,6 @@
       ]
     },
     "CONFIG_READABLE_ASM": {},
-    "CONFIG_READ_ONLY_THP_FOR_FS": {},
     "CONFIG_REALTEK_AUTOPM": {
       "built_in": [
         0,
@@ -337321,6 +337318,7 @@
     },
     "CONFIG_RING_BUFFER_ALLOW_SWAP": {},
     "CONFIG_RING_BUFFER_BENCHMARK": {},
+    "CONFIG_RING_BUFFER_PERSISTENT_INJECT": {},
     "CONFIG_RING_BUFFER_STARTUP_TEST": {},
     "CONFIG_RING_BUFFER_VALIDATE_TIME_DELTAS": {},
     "CONFIG_RIONET": {
@@ -346381,6 +346379,7 @@
         ]
       ]
     },
+    "CONFIG_RTC_HCTOSYS_TIME32_LIMIT": {},
     "CONFIG_RTC_I2C_AND_SPI": {
       "built_in": [
         0,
@@ -420460,6 +420459,7 @@
     "CONFIG_TEST_UDELAY": {},
     "CONFIG_TEST_USER_COPY": {},
     "CONFIG_TEST_VMALLOC": {},
+    "CONFIG_TEST_WORKQUEUE": {},
     "CONFIG_TEST_XARRAY": {},
     "CONFIG_TEXTSEARCH": {
       "built_in": [
@@ -424632,7 +424632,6 @@
         64
       ]
     },
-    "CONFIG_TLS_TOE": {},
     "CONFIG_TMD_HERMES": {
       "module": [
         0,
@@ -431368,6 +431367,7 @@
         64
       ]
     },
+    "CONFIG_TRUSTED_KEYS_DEBUG": {},
     "CONFIG_TRUSTED_KEYS_PKWM": {},
     "CONFIG_TRUSTED_KEYS_TPM": {
       "built_in": [
@@ -475197,6 +475197,7 @@
         ]
       ]
     },
+    "CONFIG_WATCHDOG_PRETIMEOUT_DEFAULT_GOV_DUMP": {},
     "CONFIG_WATCHDOG_PRETIMEOUT_DEFAULT_GOV_NOOP": {
       "built_in": [
         0,
